@@ -37,8 +37,6 @@ Ook gemeenten stappen over. Groningen vertelt in Binnenlands Bestuur over zijn e
 
 Naast het toepassen van concrete maatregelen om asfalt zo duurzaam mogelijk te maken wanneer vervanging nodig is, ligt er mogelijk nog meer duurzaamheidswinst in het verantwoord uitstellen van die vervanging door middel van levensduurverlengend onderhoud (LVO). LVO richt zich op het langer in goede en veilige staat houden van bestaande infrastructuur, zodat groot onderhoud of volledige vervanging minder snel nodig is. Hierdoor kunnen het gebruik van nieuwe grondstoffen en de CO₂-uitstoot die gepaard gaat met productie, transport en verwerking worden verminderd. Momenteel onderzoeken we of en hoe we LVO structureel kunnen gaan toepassen.
 
-Een voorbeeld is de 'verjongingscrème' voor asfalt: een middel dat het bindmiddel in het asfalt weer soepel maakt, zodat de weg een paar jaar langer meegaat. In de begroting voor 2027 stelt de provincie voor om provinciale wegen ermee te behandelen ([Bright](https://www.bright.nl/nieuws/2142011/zuid-holland-gaat-flink-smeren-met-deze-verjongingscreme-voor-asfalt.html), oktober 2026).
-
 </div>
 
 <div class="voorbeeld" markdown="1">
