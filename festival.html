@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Festival Bereikbaar | Kansen voor Zuid-Holland</title>
   <link rel="icon" href="img/favicon.png">
-  <script src="data/sessies2027.js"></script> <!-- sessies; lege lijst = "volgen nog" -->
+  <script src="data/sessies2027.js"></script>
+  <script src="data/kanskleuren.js"></script> <!-- kleuren + iconen van de tien kansen --> <!-- sessies; lege lijst = "volgen nog" -->
   <script src="scr/parse.js"></script>
 
   <style>
@@ -32,17 +33,19 @@
       font-family: "Karbon", Arial, sans-serif;
       font-size: 18px;
       line-height: 1.5;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 16px 24px;
+      margin: 0;
     }
+    /* Kop zoals _layouts/pzh (kansenpagina): logo tegen de rand, banner over de volle breedte */
+    .logobar { display: flex; align-items: center; }
+    .logobar a { display: inline-block; line-height: 0; }
+    .banner { display: block; width: 100%; }
+    .content { max-width: 1200px; margin: 0 auto; padding: 0 24px 24px; }
     img { max-width: 100%; height: auto; }
     a { color: #00804d; }
     a:hover { color: #004d2e; }
     h1, h2 { color: #281f6b; font-weight: 500; line-height: 1.15; }
     h1 { font-size: 48px; margin: 24px 0 15px; }
     h2 { font-size: 32px; margin-top: 40px; }
-    .banner { display: block; width: 100%; margin-top: 12px; }
 
     table { width: 100%; border-collapse: collapse; }
     th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
@@ -99,6 +102,40 @@
     .popup-left { flex: 1; }
     .popup-right { flex: 1; display: flex; align-items: center; justify-content: center; }
 
+    /* Kanstracks: elke sessie hoort bij één van de tien kansen (data/kanskleuren.js) */
+    .tracks { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 12px 0 8px; }
+    .track { background: var(--c); color: var(--t, #fff); border: 0; padding: 8px 10px; text-align: left; font: inherit; cursor: pointer; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto 1fr; gap: 0 8px; min-height: 96px; opacity: 1; }
+    .track .nr { font-size: 34px; font-weight: 500; line-height: .9; }
+    .track .tt { font-size: 13px; line-height: 1.15; text-transform: uppercase; font-weight: 500; }
+    .track svg { grid-column: 1 / 3; width: 44px; height: 34px; justify-self: end; align-self: end; }
+    .track .aantal { font-size: 12px; grid-column: 1 / 3; align-self: end; margin-top: -18px; }
+    .track .aantal.leeg { opacity: .8; font-style: italic; }
+    .tracks.filter .track { opacity: .35; }
+    .tracks.filter .track.aan { opacity: 1; outline: 3px solid #16113b; outline-offset: 2px; }
+    .filterinfo { font-size: 15px; margin: 0 0 12px; }
+    td.kans { width: 44px; padding: 6px; }
+
+    /* Weergave per kans: dunne gekleurde regel, daaronder de sessies als blokjes */
+    .groep { margin: 22px 0 0; scroll-margin-top: 12px; }
+    .groepkop { display: flex; align-items: center; gap: 10px; background: var(--c); color: var(--t, #fff); padding: 4px 12px; font-weight: 500; }
+    .groepkop svg { width: 30px; height: 24px; flex: none; }
+    .groepkop .knr { font-size: 22px; line-height: 1; }
+    .groepkop a { margin-left: auto; color: inherit; font-weight: 400; font-size: 15px; }
+    .blokken { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 8px 0 0 28px; }
+    .sessieblok { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: #f6f6f6; border: 0; border-left: 5px solid var(--c); padding: 10px 14px; cursor: pointer; }
+    .sessieblok:hover, .sessieblok:focus-visible { background: #ececec; }
+    .sessieblok b { display: block; font-weight: 500; color: #281f6b; line-height: 1.3; }
+    .sessieblok span { display: block; font-size: 15px; color: #5c5c5c; margin-top: 3px; }
+    .wissel { font-size: 15px; margin: 4px 0 0; }
+    .kansje { display: inline-grid; place-items: center; width: 34px; height: 34px; background: var(--c); color: var(--t, #fff); font-weight: 500; font-size: 18px; }
+    .popup .popband { color: var(--t, #fff); }
+    .popband { display: none; align-items: center; gap: 12px; margin: -16px -20px 14px; padding: 10px 20px; background: var(--c); color: var(--t, #fff); text-decoration: none; }
+    .popband svg { width: 54px; height: 40px; flex: none; }
+    .popband b { font-weight: 500; font-size: 20px; }
+    .popup.metkans { background: #fff; }
+    .popup.metkans .popband { display: flex; }
+    .popup.metkans .close { background: #f4f4f4; }
+
     /* Plattegronden */
     .floor { display: none; }
     .floor.active { display: block; }
@@ -139,7 +176,8 @@
 
     /* Mobiel: sessies als kaartjes, pop-up schermvullend */
     @media (max-width: 700px) {
-      body { padding: 10px 16px; font-size: 17px; }
+      body { font-size: 17px; }
+      .content { padding: 0 16px 16px; }
       h1 { font-size: 32px; }
       h2 { font-size: 24px; }
       .popup h2 { font-size: 22px; }
@@ -151,6 +189,11 @@
       #sessionsList tr { border: 1px solid #ddd; border-radius: 8px; margin-bottom: 10px; overflow: hidden; }
       #sessionsList td { border: none; padding: 6px 10px; }
       #sessionsList td.extra { display: none; }
+      #sessionsList tr { border-left: 8px solid var(--c, #ddd); }
+      #sessionsList td.kans { display: none; }
+      .tracks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .track { min-height: 72px; }
+      .blokken { margin-left: 10px; }
       .session-title { font-weight: 500; }
       .session-meta { display: block; color: #5c5c5c; font-size: 0.9em; }
     }
@@ -162,11 +205,20 @@
     .dark-mode th { background-color: #222; }
     .dark-mode #sessionsTable tr:hover { background-color: #333; }
     .dark-mode .geel, .dark-mode .geel h2 { color: #16113b; }
+    .dark-mode .popup.metkans, .dark-mode .popup.metkans h2 { color: #16113b; }
+    .dark-mode .tracks.filter .track.aan { outline-color: #fff; }
+    .dark-mode .sessieblok { background: #1d1d1d; }
+    .dark-mode .sessieblok:hover { background: #2a2a2a; }
+    .dark-mode .sessieblok b { color: #fff; }
+    .dark-mode .sessieblok span { color: #bbb; }
   </style>
 </head>
 <body>
-  <img src="img/PZHlogo253x84.png" alt="Provincie Zuid-Holland" width="253" height="84">
+  <div class="logobar">
+    <a href="kansen/"><img src="img/PZHlogo253x84.png" alt="Provincie Zuid-Holland, naar de kansenstudie" width="253" height="84"></a>
+  </div>
   <img class="banner" src="img/festival2027laag.png" alt="Festival Bereikbaar, dinsdag 9 februari 2027, provinciehuis Zuid-Holland">
+  <main class="content">
 
   <h1>Festival Bereikbaar | Kansen voor Zuid-Holland</h1>
   <p><strong>Dinsdagmiddag 9 februari 2027, provinciehuis Zuid-Holland in Den Haag.</strong></p>
@@ -196,10 +248,18 @@
   </div>
   <!-- Met sessies -->
   <div id="sessiesLijst" hidden>
+    <div id="tracksBlok" hidden>
+      <p>De <a href="kansen/">kansen voor Zuid-Holland</a> geven structuur, maar niet alles hoeft erin te passen! <span id="trackuitleg"></span></p>
+      <div class="tracks" id="tracks"></div>
+      <p class="filterinfo" id="filterinfo" hidden></p>
+    </div>
+    <p class="wissel" id="wissel" hidden></p>
     <p>Je kunt uit <span id="aantal"></span> deelsessies kiezen. Keuzestress? Geen zorgen: je kiest op de middag gewoon zelf waar je heen wilt. Je hoeft je niet voor sessies aan te melden. Klik op een sessie voor meer info.</p>
+    <div id="groepen" hidden></div>
     <table id="sessionsList">
       <thead>
         <tr>
+          <th class="kolKans">Kans</th>
           <th class="kolTijd">Tijd</th>
           <th>Sessie</th>
           <th>Spreker</th>
@@ -227,9 +287,12 @@
   <div id="floor1" class="floor"><img src="img/VergaderzalenC1.png" alt="Plattegrond eerste verdieping" onclick="openFullscreen(this)"></div>
   -->
 
+  </main>
+
   <!-- Pop-up per sessie -->
   <div id="overlay"></div>
   <div class="popup geel" id="sessionPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <a class="popband" id="popband" target="_blank"></a>
     <button class="close" onclick="closePopup()">Sluiten ✕</button>
     <h2 id="popupTitle"></h2>
     <div id="popupContent">
@@ -261,6 +324,12 @@
       document.body.classList.add('dark-mode');
     }
 
+    const kansVan = n => (typeof KANSEN !== 'undefined') ? KANSEN.find(k => k.n == n) : null;
+    const kleur = k => k ? `--c:${k.c};${k.t ? '--t:' + k.t : ''}` : '';
+    let kansFilter = getQueryParam('kans');
+    // Weergave: per kans (standaard zodra sessies een kans hebben) of als tijdtabel (?weergave=tijd)
+    const SPECIAL = { k: 'Special', c: '#5c5c5c' };
+
     function sortSessions(sessions) {
       const opZaal = getQueryParam('sort') === 'zaal';
       return sessions
@@ -288,6 +357,26 @@
       document.getElementById('sessiesLijst').hidden = false;
       document.getElementById('aantal').textContent = sessions.length;
 
+      const metKans = sessions.some(s => kansVan(s.kans));
+      const perKans = metKans && getQueryParam('weergave') !== 'tijd';
+      document.querySelector('.kolKans').hidden = !metKans;
+      if (metKans) tekenTracks(sessions, perKans);
+      if (perKans) {
+        tekenGroepen(sessions);
+        if (sessions.some(s => s.tijd)) {
+          const w = document.getElementById('wissel');
+          w.hidden = false;
+          w.innerHTML = 'Liever op tijd? <a href="festival.html?weergave=tijd#sessies">Bekijk als tijdschema</a>';
+        }
+        return;
+      }
+      if (metKans) {
+        const w = document.getElementById('wissel');
+        w.hidden = false;
+        w.innerHTML = '<a href="festival.html#sessies">Bekijk per kans</a>';
+      }
+      document.getElementById('sessionsList').hidden = false;
+
       const metTijd = sessions.some(s => s.tijd);
       const metZaal = sessions.some(s => s.zaal);
       document.querySelector('.kolTijd').hidden = !metTijd;
@@ -296,8 +385,12 @@
       const tableBody = document.getElementById('sessionsTable');
       sessions.forEach((session) => {
         const meta = [session.tijd, session.zaal].filter(Boolean).join(' - ');
+        const k = kansVan(session.kans);
         const row = document.createElement('tr');
+        row.dataset.kans = session.kans || '';
+        if (k) row.style.cssText = kleur(k);
         row.innerHTML =
+          (metKans ? `<td class="kans">${k ? `<span class="kansje" title="${k.k}">${k.n}</span>` : ''}</td>` : '') +
           (metTijd ? `<td class="tijd extra">${session.tijd || ''}</td>` : '') +
           `<td><div class="session-title">${session.title}</div><div class="session-meta">${meta}</div></td>` +
           `<td class="spreker">${session.spreker || ''}</td>` +
@@ -305,6 +398,67 @@
         row.addEventListener('click', () => showPopup(session));
         tableBody.appendChild(row);
       });
+      pasFilterToe();
+    }
+
+    function tekenGroepen(sessions) {
+      const box = document.getElementById('groepen');
+      document.getElementById('sessionsList').hidden = true;
+      box.hidden = false;
+      const groepen = KANSEN.map(k => ({ k, lijst: sessions.filter(s => s.kans == k.n) }))
+        .concat([{ k: SPECIAL, lijst: sessions.filter(s => !kansVan(s.kans)) }])
+        .filter(g => g.lijst.length);
+      box.innerHTML = '';
+      groepen.forEach(g => {
+        const k = g.k;
+        const sec = document.createElement('section');
+        sec.className = 'groep';
+        sec.id = k.n ? 'kans-' + k.n : 'special';
+        sec.style.cssText = kleur(k);
+        sec.innerHTML = `<div class="groepkop">${k.n ? `<span class="knr">${k.n}</span>${kansIcoon(k.i)}` : ''}<span>${k.k}</span>${k.u ? `<a href="${k.u}">over deze kans</a>` : ''}</div><div class="blokken"></div>`;
+        const blokken = sec.querySelector('.blokken');
+        g.lijst.forEach(session => {
+          const b = document.createElement('button');
+          b.className = 'sessieblok';
+          const meta = [session.spreker, session.tijd, session.zaal].filter(Boolean).join(' · ');
+          b.innerHTML = `<b>${session.title}</b>${meta ? `<span>${meta}</span>` : ''}`;
+          b.addEventListener('click', () => showPopup(session));
+          blokken.appendChild(b);
+        });
+        box.appendChild(sec);
+      });
+    }
+
+    function tekenTracks(sessions, perKans) {
+      document.getElementById('tracksBlok').hidden = false;
+      document.getElementById('trackuitleg').textContent = perKans
+        ? 'Klik op een kans om naar de sessies te gaan.'
+        : 'Klik op een kans om alleen die sessies te zien.';
+      document.getElementById('tracks').innerHTML = KANSEN.map(k => {
+        const n = sessions.filter(s => s.kans == k.n).length;
+        const aantal = n ? `${n} ${n === 1 ? 'sessie' : 'sessies'}` : 'nog geen sessies';
+        return `<button class="track" data-kans="${k.n}" style="${kleur(k)}"><span class="nr">${k.n}</span><span class="tt">${k.k}</span>${kansIcoon(k.i)}<span class="aantal${n ? '' : ' leeg'}">${aantal}</span></button>`;
+      }).join('');
+      document.querySelectorAll('.track').forEach(b => b.addEventListener('click', () => {
+        if (perKans) {
+          const doel = document.getElementById('kans-' + b.dataset.kans);
+          if (doel) doel.scrollIntoView({ behavior: 'smooth' });
+          return;
+        }
+        kansFilter = (kansFilter == b.dataset.kans) ? null : b.dataset.kans;
+        pasFilterToe();
+      }));
+    }
+
+    function pasFilterToe() {
+      const tracks = document.getElementById('tracks');
+      tracks.classList.toggle('filter', !!kansFilter);
+      tracks.querySelectorAll('.track').forEach(b => b.classList.toggle('aan', b.dataset.kans == kansFilter));
+      document.querySelectorAll('#sessionsTable tr').forEach(r => r.hidden = !!kansFilter && r.dataset.kans != kansFilter);
+      const info = document.getElementById('filterinfo');
+      const k = kansVan(kansFilter);
+      info.hidden = !k;
+      if (k) info.innerHTML = `Je ziet alleen de sessies bij kans ${k.n}, ${k.k.toLowerCase()}. <a href="#sessies" onclick="kansFilter=null;pasFilterToe();return false">Toon alle sessies</a>`;
     }
 
     // Functie om de pop-up te tonen
@@ -322,6 +476,15 @@
       document.getElementById('popupSpeakerContainer').style.display = session.spreker ? 'block' : 'none';
       document.getElementById('popupSpeaker').innerHTML = session.spreker || '';
 
+      const k = kansVan(session.kans);
+      const popup = document.getElementById('sessionPopup');
+      popup.classList.toggle('metkans', !!k);
+      if (k) {
+        const band = document.getElementById('popband');
+        band.style.cssText = kleur(k);
+        band.href = k.u;
+        band.innerHTML = `${kansIcoon(k.i)}<b>Kans ${k.n} · ${k.k}</b>`;
+      }
       document.getElementById('sessionPopup').style.display = 'block';
       document.getElementById('overlay').style.display = 'block';
     }

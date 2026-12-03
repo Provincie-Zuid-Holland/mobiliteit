@@ -12,7 +12,8 @@
 //     details: "Wat gaan we doen? [Meer info](https://... _blank)",
 //     rechts: "![|max-height: 250px](img/plaatje.jpg)",
 //     tijd: "14:30",
-//     zaal: "Tuinzaal"
+//     zaal: "Tuinzaal",
+//     kans: 3            (track: nummer van de kans 1-10, zie data/kanskleuren.js)
 //   },
 const data = {
   sessions: [
