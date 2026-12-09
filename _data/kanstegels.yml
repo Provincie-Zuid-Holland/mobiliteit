@@ -1,0 +1,87 @@
+# De kansen voor kansen2/ (tegelstijl). Zelfde kleuren en iconen als data/kanskleuren.js (festival).
+# kort = naam op de tegel, lang = titel van de kanspagina, t = tekstkleur op lichte tegels (anders wit),
+# samenvatting = tekst in het vak onder de tegels op de overzichtspagina.
+
+kansen:
+  - slug: nabijheid
+    kort: 'Voorzieningen dichtbij'
+    lang: 'Zorg voor voorzieningen dichtbij'
+    kleur: '#b24a00'
+    tekst: '#ffffff'
+    icoon: huis
+    samenvatting: 'Wonen & werken bij voorzieningen en goed OV maken dat je veel bestemmingen goed kunt bereiken. Mobiliteit begint daarom met verstandige ruimtelijke ordening. Liggen wonen en werk ver van elkaar, dan moeten mensen langer reizen en kiezen ze vaker voor de auto dan de fiets. Woon je dichtbij veel voorzieningen en hoogwaardig OV, dan ben je minder tijd kwijt aan reizen en kun je ook makkelijker kiezen voor lopen en fietsen.'
+  - slug: actief
+    kort: 'Lopen & fietsen'
+    lang: 'Prioriteit voor lopen & fietsen'
+    kleur: '#629623'
+    tekst: '#ffffff'
+    icoon: fiets
+    samenvatting: 'Stel je eens voor dat we onze ruimtelijke puzzel zó leggen dat veel woningen, werklocaties en voorzieningen binnen een kwartiertje fietsen (of lopen) te bereiken zijn. Niet alleen in stedelijk gebied, maar ook daarbuiten. Door de komst van de e-bike is dat steeds haalbaarder. Zo pakken steeds meer mensen de fiets en kunnen mensen (en goederen) die wél op de (vracht)auto zijn aangewezen, met minder files doorrijden naar hun bestemming. Denk aan aantrekkelijke, groene en veilige loop- en (door)fietsroutes en aan voldoende mogelijkheden en ruimte om fietsen veilig te stallen. Lopen en fietsen is gezond, schoon en stil.'
+  - slug: ov
+    kort: 'Openbaar vervoer'
+    lang: 'Ruim baan voor openbaar vervoer & publieke mobiliteit'
+    kleur: '#281f6b'
+    tekst: '#ffffff'
+    icoon: bus
+    samenvatting: 'De kracht van het openbaar vervoer is het bundelen van individuele ritten tot collectieve stromen. Hoe meer reizigers, des te hoger de frequentie. Collectief vervoer met bussen en treinen scheelt ruimte, levert veiliger verkeer op en is beter voor het klimaat. Overheden kunnen het OV versnellen & stimuleren, zodat het meer reizigers trekt. Ze kunnen ook zorgen dat de internationale trein terrein wint op het vliegtuig voor reizen tot 750 kilometer. Onder publieke mobiliteit vallen alle manieren om van A naar B te reizen als je niet met eigen vervoer rijdt. De basis is het openbaar vervoer, met daarnaast ook taxibusjes (van gemeenten of regio’s) en deelvervoer. Het idee is dan dat je (bijna) altijd overal kunt komen, ook zonder eigen auto of fiets.'
+  - slug: deelvervoer
+    kort: 'Deelvervoer & hubs'
+    lang: 'Deelvervoer & hubs'
+    kleur: '#7badde'
+    tekst: '#281f6b'
+    icoon: hub
+    samenvatting: 'Je hoeft niet overal een fiets te hebben, maar wilt misschien wel overal een fiets kunnen gebruiken. Dat is de deelfiets. Omdat een deelfiets na elkaar meerdere ‘baasjes’ heeft, gebruikt hij minder ruimte dan tweede of derde privéfietsen die vaak lang bij een station gestald staan. Er zijn ook deelbakfietsen, deelscooters en deelauto’s. Om fiets, OV, deelvervoer en auto handig te kunnen combineren, moet je snel en makkelijk kunnen overstappen bij stations, R-nethaltes hubs of andere knooppunten.'
+  - slug: veilig
+    kort: 'Veilig onderweg'
+    lang: 'Minder verkeersdoden en -gewonden'
+    kleur: '#efcc36'
+    tekst: '#281f6b'
+    icoon: schild
+    samenvatting: 'Elk jaar vallen er in heel Zuid-Holland ongeveer 100 doden (waarvan 10 op provinciale wegen) en 10.000 gewonden in het verkeer. Die aantallen verkeersslachtoffers stijgen onder andere door een combinatie van meer inwoners, meer ouderen, meer voertuigen, grotere voertuigen, snellere voertuigen, meer snelheidsverschillen en meer afleiding. Om het verkeer veiliger te maken, zijn meer maatregelen nodig zoals betere wegen (met meer 30 km-zones, bredere fietspaden), meer verkeersonderwijs en striktere handhaving. Het nationale doel is om in 2050 nul verkeersdoden te hebben.'
+  - slug: voor-iedereen
+    kort: 'Voor iedereen'
+    lang: 'Mobiliteit voor iedereen'
+    kleur: '#aa0067'
+    tekst: '#ffffff'
+    icoon: mensen
+    samenvatting: 'Als voetganger met een beperking loop je regelmatig tegen obstakels aan. Niet iedereen durft te fietsen. Mensen voelen zich in toenemende mate onveilig op straat of in het OV. Sommige parkeergarages zijn eng. En niet iedereen heeft genoeg geld voor een fiets, het OV of de auto. Maar iedereen moet kunnen meedoen, naar school, studie of werk. Iedereen moet naar de dokter of de winkel of wil naar het park, sportveld of theater. Daarom moet iedereen zijn bestemming kunnen bereiken.'
+  - slug: infra
+    kort: 'Goede infrastructuur'
+    lang: 'Goed functionerende & circulaire infrastructuur'
+    kleur: '#847062'
+    tekst: '#ffffff'
+    icoon: brug
+    samenvatting: 'Infrastructuur moet goed worden onderhouden. Veel naoorlogse auto-, spoor- en waterwegen, bruggen, tunnels en viaducten zijn aan groot onderhoud toe, ook door intensiever gebruik en zwaardere voertuigen. Dat kost veel tijd en geld en moeten we dus slim doen. De provincie Zuid-Holland wil in 2050 circulair zijn, dus reststromen volledig opnieuw benutten. Oók op het gebied van infrastructuur. Circulaire infra zorgt ervoor dat we ons milieu schoner achterlaten en minder afhankelijk worden van grondstoffen, ook uit andere landen.'
+  - slug: duurzaam
+    kort: 'Duurzaam & schoon'
+    lang: 'Duurzaam & schoon vervoer (mensen & goederen)'
+    kleur: '#00804d'
+    tekst: '#ffffff'
+    icoon: blad
+    samenvatting: 'Het overgrote deel van de voer- en vaartuigen in Zuid-Holland gebruikt nog fossiele brandstoffen. Dat veroorzaakt het broeikasgas CO2 en schadelijk fijnstof en stikstofoxiden (NOx). De ambitie is om met grote stappen naar nul uitstoot te gaan, uiterlijk in 2050. Auto’s, bussen, bestelwagens, vrachtwagens en schepen. Die kunnen allemaal vooruit op elektriciteit. Inmiddels hebben al vijf Zuid-Hollandse gemeenten een zero-emissiezone ingevoerd. Dat zijn Delft, Den Haag, Gouda, Leiden en Rotterdam. Alphen aan den Rijn volgt op 1 januari 2027.'
+  - slug: smart
+    kort: 'Slimme mobiliteit'
+    lang: 'Slimme mobiliteit'
+    kleur: '#503d90'
+    tekst: '#ffffff'
+    icoon: slim
+    samenvatting: 'Smart mobility is een term die vaak valt voor het oplossen van mobiliteitsproblemen. Het gaat over het samenbrengen én sturen van vraag en aanbod (diensten, verkeer, systemen). Denk aan verkeersmanagement voor ‘groene golven’, de kans op ongevallen, de kortste brugopeningen, de snelste ritten en werkzaamheden aan de weg. Of zelfs aan zelfrijdende auto’s, bussen, metro’s en vrachtwagens. Deze slimme mobiliteit kan helpen ons verkeer aantrekkelijker, duurzamer, efficiënter, schoner, toegankelijker én veiliger te maken, ook door alternatieven als lopen, fietsen en OV bij automobilisten in beeld te brengen.'
+  - slug: gedrag
+    kort: 'Gedrag'
+    lang: 'Veranderingen draaien om gedrag'
+    kleur: '#d11f3d'
+    tekst: '#ffffff'
+    icoon: hoofd
+    samenvatting: 'Om de kansen voor bereikbaarheid optimaal te benutten en effectief beleid te maken, moeten we rekening te houden met menselijk gedrag. We moeten ons bewust zijn dat mensen zich niet altijd rationeel gedragen en dat er geen verandering plaats kan vinden zonder mensen mee te krijgen. In Zuid-Holland Bereikbaar werken we samen aan gedragsverandering.'
+
+iconen:
+  huis: '<path d="M8 22 24 9l16 13"/><path d="M12 19v20h24V19"/><path d="M20 39V28h8v11"/><circle cx="38" cy="10" r="0"/>'
+  fiets: '<circle cx="12" cy="32" r="7"/><circle cx="36" cy="32" r="7"/><path d="M12 32l7-13h12l5 13M19 19l7 13h6M17 15h6M31 19l-2-5h5"/>'
+  bus: '<rect x="10" y="7" width="28" height="30" rx="5"/><path d="M10 22h28M14 13h20"/><circle cx="17" cy="30" r="1.6"/><circle cx="31" cy="30" r="1.6"/><path d="M15 37v4M33 37v4"/>'
+  hub: '<path d="M24 42s-12-12-12-21a12 12 0 0 1 24 0c0 9-12 21-12 21z"/><circle cx="24" cy="21" r="4"/><path d="M24 9v-4M36 21h4M8 21h4"/>'
+  schild: '<path d="M24 6 39 11v11c0 10-7 17-15 20C16 39 9 32 9 22V11z"/><path d="m17 24 5 5 9-10"/>'
+  mensen: '<circle cx="14" cy="14" r="4"/><circle cx="34" cy="14" r="4"/><circle cx="24" cy="20" r="4"/><path d="M6 36c0-7 4-12 8-12M42 36c0-7-4-12-8-12M15 42c0-8 4-13 9-13s9 5 9 13"/>'
+  brug: '<path d="M-7 28h62"/><path d="M2 28Q24 6 46 28"/><path d="M7.5 23.2V28M13 19.8V28M24 17v11M35 19.8V28M40.5 23.2V28"/><path d="M2 28v8M46 28v8"/><path d="M-3 40c3-2 6-2 9 0s6 2 9 0 6-2 9 0 6 2 9 0 6-2 9 0 6 2 9 0"/>'
+  blad: '<path d="M10 38C10 20 22 10 40 8c0 18-10 30-28 30z"/><path d="M10 38 28 20"/>'
+  slim: '<rect x="13" y="5" width="22" height="38" rx="4"/><path d="M21 38h6"/><circle cx="19" cy="14" r="2"/><circle cx="29" cy="28" r="2"/><path d="M19 16c0 6 10 4 10 10"/>'
+  hoofd: '<path d="M30 42v-7h4a3 3 0 0 0 3-3v-5l3-1-3-6C37 12 31 6 23 6 15 6 9 12 9 20c0 5 2 9 6 12v10"/><path d="M17 20h12m-4-4 4 4-4 4"/>'

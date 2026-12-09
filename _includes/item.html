@@ -3,7 +3,7 @@
 {%- comment -%} geen url: blok zonder link (bijvoorbeeld de studie waar je al op zit) {%- endcomment -%}
 <div class="item achtergrondWit">
   <div class="item-left">
-    <img src="{{ include.item.image }}" alt="{{ include.item.title }}">
+    <img src="{{ include.imgpad }}{{ include.item.image }}" alt="{{ include.item.title }}">
   </div>
   <div class="item-right">
     <h3>{{ include.item.title }}</h3>
@@ -13,7 +13,7 @@
 {%- elsif include.item.extra_url -%}
 <div class="item achtergrondWit">
   <div class="item-left">
-    <a href="{{ item_url }}" class="item-link"><img src="{{ include.item.image }}" alt="{{ include.item.title }}"></a>
+    <a href="{{ item_url }}" class="item-link"><img src="{{ include.imgpad }}{{ include.item.image }}" alt="{{ include.item.title }}"></a>
   </div>
   <div class="item-right">
     <h3><a href="{{ item_url }}" class="item-link">{{ include.item.title }}</a></h3>
@@ -25,7 +25,7 @@
 <a href="{{ item_url }}" class="item-link">
   <div class="item achtergrondWit">
     <div class="item-left">
-      <img src="{{ include.item.image }}" alt="{{ include.item.title }}">
+      <img src="{{ include.imgpad }}{{ include.item.image }}" alt="{{ include.item.title }}">
     </div>
     <div class="item-right">
       <h3>{{ include.item.title }}</h3>

@@ -1,0 +1,2 @@
+{%- comment -%} Lijnicoon van een kans. Gebruik: {% include kansicoon.html i="fiets" %} (namen in _data/kanstegels.yml) {%- endcomment -%}
+<svg viewBox="{% if include.i == 'brug' %}-8 4 64 40{% else %}0 0 48 48{% endif %}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"{% if include.i == 'brug' %} class="breed"{% endif %}>{{ site.data.kanstegels.iconen[include.i] }}</svg>

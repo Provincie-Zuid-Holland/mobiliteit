@@ -1,0 +1,59 @@
+<!-- _layouts/kansen2: kansenstudie in tegelstijl. Front matter: kans: <slug> voor een kanspagina, anders overzicht -->
+{%- if page.kans %}{% assign k = site.data.kanstegels.kansen | where: "slug", page.kans | first %}{% endif -%}
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <title>{% if k %}{{ k.kort }} · Kansen voor Zuid-Holland{% else %}{{ page.title }}{% endif %}</title>
+    <link rel=icon href="/mobiliteit/img/favicon.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="/mobiliteit/css/style.css">
+    <link rel="stylesheet" href="/mobiliteit/css/flex.css">
+    <link rel="stylesheet" href="/mobiliteit/css/kansen2.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      function menuFunction() {
+        var x = document.getElementById("myTopnav");
+        x.className = x.className === "topnav" ? "topnav responsive" : "topnav";
+      }
+    </script>
+  </head>
+  <body class="{% if k %}kanspagina{% else %}overzicht{% endif %}"{% if k %} style="--c:{{ k.kleur }};--t:{{ k.tekst }}"{% endif %}>
+    <div class="logobar">
+      <a href="/mobiliteit/kansen2/" class="logo-link">
+        <img src="/mobiliteit/img/PZHlogo253x84.png" alt="Provincie Zuid-Holland, naar Kansen voor Zuid-Holland" width="253" height="84">
+      </a>
+      <div class="topnav" id="myTopnav">
+        {% if k %}<a href="/mobiliteit/kansen2/">Kansen voor Zuid-Holland</a>{% endif %}
+        <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
+        <a href="javascript:void(0);" class="icon" onclick="menuFunction()"><span class="material-icons">dehaze</span></a>
+      </div>
+    </div>
+    <div class="content" id="content">
+      {%- if k %}
+      <div class="kanskop">
+        <div>{% if k.lang != k.kort %}<p class="label">{{ k.kort }}</p>{% endif %}<h1>{{ k.lang }}</h1></div>
+        {% include kansicoon.html i=k.icoon %}
+      </div>
+      {%- else %}
+      <h1>{{ page.kop | default: page.title | escape }}</h1>
+      {%- endif %}
+      {{ content }}
+      {%- if k %}
+      <div class="alletegels">{% include kanstegels.html klein=true huidig=page.kans %}</div>
+      {%- endif %}
+    </div>
+    <script>
+      // Overzicht: vak onder de tegels toont de samenvatting van de kans onder de muis (of met Tab)
+      (function () {
+        var pan = document.getElementById('paneel'); if (!pan) return;
+        function zet(slug) { pan.querySelectorAll('.p').forEach(function (p) { p.classList.toggle('aan', (p.dataset.slug || '') === slug); }); }
+        document.querySelectorAll('.tegels:not(.klein) .tegel').forEach(function (t) {
+          t.addEventListener('mouseenter', function () { zet(t.dataset.slug); });
+          t.addEventListener('focus', function () { zet(t.dataset.slug); });
+        });
+      })();
+    </script>
+  </body>
+</html>

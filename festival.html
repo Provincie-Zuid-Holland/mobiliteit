@@ -103,11 +103,12 @@
     .popup-right { flex: 1; display: flex; align-items: center; justify-content: center; }
 
     /* Kanstracks: elke sessie hoort bij één van de tien kansen (data/kanskleuren.js) */
-    .tracks { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 12px 0 20px; }
-    .track { background: var(--c); color: var(--t, #fff); border: 0; padding: 10px 12px; text-align: left; font: inherit; text-decoration: none; cursor: pointer; display: grid; grid-template-rows: auto 1fr; gap: 4px; min-height: 112px; opacity: 1; }
-    .track .tt { font-size: 17px; line-height: 1.1; text-transform: uppercase; font-weight: 500; }
-    .track svg { width: 48px; height: 38px; justify-self: end; align-self: end; }
-    .track .aantal { font-size: 12px; align-self: end; margin-top: -20px; }
+    .tracks { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 12px 0 20px; max-width: 800px; }
+    .track { background: var(--c); color: var(--t, #fff); border: 0; padding: 10px 12px; text-align: left; font: inherit; text-decoration: none; cursor: pointer; display: grid; grid-template-rows: auto 1fr; gap: 4px; aspect-ratio: 1; opacity: 1; }
+    .track .tt { font-size: 16px; line-height: 1.1; text-transform: uppercase; font-weight: 500; }
+    .track svg { width: 56%; height: auto; justify-self: center; align-self: center; }
+    .track svg.breed { width: 76%; }
+    .track .aantal { font-size: 12px; }
     .track .aantal.leeg { opacity: .8; font-style: italic; }
     .tracks.filter .track { opacity: .35; }
     .tracks.filter .track.aan { opacity: 1; outline: 3px solid #16113b; outline-offset: 2px; }
@@ -191,7 +192,6 @@
       #sessionsList tr { border-left: 8px solid var(--c, #ddd); }
       #sessionsList td.kans { display: none; }
       .tracks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .track { min-height: 88px; }
       .track .tt { font-size: 15px; }
       .blokken { margin-left: 10px; }
       .session-title { font-weight: 500; }
