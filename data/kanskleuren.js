@@ -1,5 +1,5 @@
 // De tien kansen uit kansen/ met kleur (PZH-palet) en icoon, voor festival en kanspagina's.
-// Kleuren en iconen vastgesteld 03-12-2026. t = tekstkleur op de lichte tegels (anders wit).
+// Kleuren en iconen vastgesteld 03-12-2026, rood en geel omgewisseld 09-12 (veilig = geel). Tegels tonen geen nummer meer. t = tekstkleur op de lichte tegels (anders wit).
 // KANS_VB = eigen viewBox per icoon (alleen de brug is breder).
 const KANS_ICONEN={
 huis:'<path d="M8 22 24 9l16 13"/><path d="M12 19v20h24V19"/><path d="M20 39V28h8v11"/><circle cx="38" cy="10" r="0"/>',
@@ -18,12 +18,12 @@ const KANSEN=[
   {n:2,k:'Lopen & fietsen',l:'Prioriteit voor lopen & fietsen',c:'#629623',i:'fiets',u:'kansen/actief.html'},
   {n:3,k:'Openbaar vervoer',l:'Ruim baan voor openbaar vervoer & publieke mobiliteit',c:'#281f6b',i:'bus',u:'kansen/ov.html'},
   {n:4,k:'Deelvervoer & hubs',l:'Deelvervoer & hubs',c:'#7badde',t:'#281f6b',i:'hub',u:'kansen/deelvervoer.html'},
-  {n:5,k:'Veilig onderweg',l:'Minder verkeersdoden en -gewonden',c:'#d11f3d',i:'schild',u:'kansen/veilig.html'},
+  {n:5,k:'Veilig onderweg',l:'Minder verkeersdoden en -gewonden',c:'#efcc36',t:'#281f6b',i:'schild',u:'kansen/veilig.html'},
   {n:6,k:'Voor iedereen',l:'Mobiliteit voor iedereen',c:'#aa0067',i:'mensen',u:'kansen/voor-iedereen.html'},
   {n:7,k:'Goede infrastructuur',l:'Goed functionerende & circulaire infrastructuur',c:'#847062',i:'brug',u:'kansen/infra.html'},
   {n:8,k:'Duurzaam & schoon',l:'Duurzaam & schoon vervoer (mensen & goederen)',c:'#00804d',i:'blad',u:'kansen/duurzaam.html'},
   {n:9,k:'Slimme mobiliteit',l:'Slimme mobiliteit',c:'#503d90',i:'slim',u:'kansen/smart.html'},
-  {n:10,k:'Gedrag',l:'Veranderingen draaien om gedrag',c:'#efcc36',t:'#281f6b',i:'hoofd',u:'kansen/gedrag.html'}
+  {n:10,k:'Gedrag',l:'Veranderingen draaien om gedrag',c:'#d11f3d',i:'hoofd',u:'kansen/gedrag.html'}
 ];
 const KANS_VB={brug:'-8 4 64 40'};
 function kansIcoon(i){return `<svg viewBox="${KANS_VB[i]||'0 0 48 48'}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${KANS_VB[i]?' class="breed"':''}>${KANS_ICONEN[i]}</svg>`;}
