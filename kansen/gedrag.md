@@ -20,7 +20,7 @@ Nu vinden we het dragen van een autogordel normaal en het roken van sigaretten o
 
 Gedragsverandering kan ook plaatsvinden doordat alternatieven de 'makkelijkere' keuze worden. Bedenk je maar eens wat er zou gebeuren als biologisch vlees goedkoper zou worden dan kiloknallers. Of als je route naar werk, door een nieuwe bushalte in je buurt en gratis OV, een stuk makkelijker en goedkoper wordt dan met de auto.
 
-<div class="voorbeeld voorbeeld--vlak" markdown="1">
+<div class="voorbeeld" markdown="1">
 
 ## Samen houden we Zuid-Holland bereikbaar
 

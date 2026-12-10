@@ -24,6 +24,16 @@ Daarmee verschuift ook de rol van de wegbeheerder. Steeds meer processen worden 
 -   **Dynamisch strookgebruik**: rijstroken en maximumsnelheden die zich automatisch aanpassen aan drukte, luchtkwaliteit en geluid.
 -   **Autonome stadslogistiek**: zelfrijdende voertuigen die goederen op rustige tijdstippen van een hub aan de stadsrand naar de binnenstad brengen.
 
+<div class="voorbeeld voorbeeld--media">
+<figure class="fig fig--animatie">
+  <picture>
+    <source srcset="/mobiliteit/kansen/img/smart-lagen.jpg" media="(prefers-reduced-motion: reduce)">
+    <img src="/mobiliteit/kansen/img/smart-lagen.webp" data-stil="/mobiliteit/kansen/img/smart-lagen.jpg" width="360" height="640" alt="Animatie in lagen: bovenin mensen in overleg, daaronder een digitale laag met datastromen, onderin de straat met auto's, fietsers, een brug en schepen." loading="lazy">
+  </picture>
+</figure>
+<div></div>
+</div>
+
 <div class="voorbeeld voorbeeld--media voorbeeld--half">
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/q6Hb0bggmdg" title="Smart mobility in Noord-Holland" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <div markdown="1">

@@ -48,6 +48,22 @@
     </div>
     </main>
     <script>
+      // Animaties (figure.fig--animatie): knop om te stoppen en weer af te spelen (WCAG 2.2.2)
+      (function () {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        document.querySelectorAll('.fig--animatie img[data-stil]').forEach(function (img) {
+          var bewegend = img.getAttribute('src'), knop = document.createElement('button');
+          knop.type = 'button'; knop.className = 'stopknop'; knop.textContent = 'Animatie stoppen';
+          knop.addEventListener('click', function () {
+            var stil = img.getAttribute('src') === bewegend;
+            img.setAttribute('src', stil ? img.dataset.stil : bewegend);
+            knop.textContent = stil ? 'Animatie afspelen' : 'Animatie stoppen';
+          });
+          img.closest('figure').appendChild(knop);
+        });
+      })();
+    </script>
+    <script>
       // Overzicht: vak onder de tegels toont de samenvatting van de kans onder de muis (of met Tab)
       (function () {
         var pan = document.getElementById('paneel'); if (!pan) return;

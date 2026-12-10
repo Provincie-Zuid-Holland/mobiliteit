@@ -1,21 +1,15 @@
 ---
 tegelstijl: true
 layout: pzh
-title: Snelstudie disclaimer
+title: Toegankelijkheid & Disclaimer
 header_image: /mobiliteit/img/zandmotorstrand.jpg
 ---
 
-Snelstudies zijn ter inspiratie en gaan vaak een stapje verder dan vastgesteld beleid. Ze zijn bedoeld voor mensen die werken aan het beter maken van Zuid-Holland. Denk aan bestuurders en ambtenaren van gemeenten, provincie en het rijk.
+Deze studies zijn ter inspiratie. We beschrijven uitdagingen en interessante oplossingen & voorbeelden. Het zijn frisse ideeën voor Zuid-Holland die het leven ook prettiger kunnen maken. Vaak staan ze al in het [herziene Omgevingsbeleid](/mobiliteit/kansen/omgevingsbeleid.html). In deze studies gaan we net een stapje verder: ter inspiratie én om op voort te bouwen.
 
-De studies zijn niet bedoeld voor algemene publicatie en voldoen niet aan alle richtlijnen die de provincie stelt.
+## Toegankelijkheid
 
-## Huisstijl
-
-Aan twee dingen houden we ons zo goed als we kunnen. Het eerste is de huisstijl van de provincie, zoals verwoord in [Wapenfeiten](https://wapenfeiten.zuid-holland.nl/). Deze pagina's gebruiken het huislettertype Karbon, de typografische maten uit het provinciale design system, en alleen kleuren uit het vastgestelde palet: PZH-blauw voor de koppen, donkerblauw voor de tekst en groen voor de links.
-
-## Digitale toegankelijkheid
-
-Het tweede is de richtlijn voor digitale toegankelijkheid. Digitale toegankelijkheid betekent dat iedereen de informatie kan bereiken, lezen, begrijpen en gebruiken.
+De provincie Zuid-Holland wil dat iedereen alle informatie en diensten op onze website goed kan lezen en gebruiken.
 
 Digitale toegankelijkheid is voor alle Nederlandse overheden wettelijk verplicht: voor websites en applicaties, voor intranet en cloudapplicaties, en voor mobiele apps. De provincie volgt daarvoor de Web Content Accessibility Guidelines (WCAG), de internationale richtlijnen voor toegankelijke websites en content. Wettelijk verplicht is minimaal [WCAG 2.1](https://www.w3.org/TR/WCAG21/); de actuele versie is [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
 
@@ -34,3 +28,7 @@ Zie je iets wat niet werkt of niet te lezen is, laat het weten via [kenniszuidho
 ## AI gebruik
 
 Teksten van deze studies zijn (bijna) volledig door mensen geschreven (en dus niet door AI gegenereerd). De webpagina's zijn door AI opgebouwd inclusief de zorg voor huisstijl en digitale toegankelijkheid.
+
+## Huisstijl
+
+We houden ons zo goed als we kunnen aan de huisstijl van de provincie, zoals verwoord in [Wapenfeiten](https://wapenfeiten.zuid-holland.nl/). Deze pagina's gebruiken het huislettertype Karbon, de typografische maten uit het provinciale design system, en alleen kleuren uit het vastgestelde palet: PZH-blauw voor de koppen, donkerblauw voor de tekst en groen voor de links.

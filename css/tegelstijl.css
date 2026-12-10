@@ -104,6 +104,9 @@ a.tegel:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 3px
 .voorbeeld--media { display: grid; grid-template-columns: var(--tegel) minmax(0, 1fr); gap: 0; padding: 0; align-items: stretch; }
 .voorbeeld--media:has(> .fig--heel) { grid-template-columns: calc(2 * var(--tegel) + 10px) minmax(0, 1fr); }
 .voorbeeld--media.voorbeeld--half { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+/* Video + tekst: zonder rand. De video is altijd 16:9 en de tekst ernaast vaak langer, dan bleef er wit onder de video binnen het kader */
+.voorbeeld--half { border: 0; gap: 30px; }
+.voorbeeld--half > div:not(.video) { padding: 0; }
 .voorbeeld--media > * { min-width: 0; }
 .voorbeeld--media > div:not(.video) { padding: 24px 30px; }
 .voorbeeld--media > .fig, .voorbeeld--media > .video { margin: 0; }
@@ -112,6 +115,13 @@ a.tegel:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 3px
 .voorbeeld--media > .fig--heel img, .beeldtekst > .fig--heel img { aspect-ratio: auto; object-fit: contain; padding: 10px; }
 .voorbeeld--media > .fig figcaption { padding: 0 10px 8px; font-size: 14px; line-height: 19px; }
 .voorbeeld--media > .fig--heel figcaption { padding-top: 0; }
+
+/* Animatie (staand, niet bijsnijden) met knop om te stoppen; bij reduced motion een stilstaand beeld */
+.voorbeeld--media > .fig--animatie img { aspect-ratio: auto; object-fit: fill; }
+.fig--animatie { position: relative; }
+.fig--animatie .stopknop { position: absolute; left: 8px; bottom: 8px; font: inherit; font-size: 15px; line-height: 20px;
+  background: #fff; color: var(--pzh-blauw); border: 2px solid var(--pzh-blauw); padding: 4px 10px; cursor: pointer; }
+.fig--animatie .stopknop:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 2px; }
 
 /* Beeld met gewone tekst ernaast, zonder kader (1b). Ook: .voorbeeld.zonderkader */
 .beeldtekst { display: grid; grid-template-columns: var(--tegel) minmax(0, 1fr); gap: 30px; align-items: start; margin: 24px 0 32px; }
@@ -181,6 +191,8 @@ a.tegel:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 3px
   .voorbeeld--media > .fig--heel, .beeldtekst > .fig--heel { width: 100%; }
   .voorbeeld--media > div:not(.video) { padding: 16px 20px 20px; }
   .voorbeeld--media.zonderkader { gap: 14px; }
+  .voorbeeld--half { gap: 14px; }
+  .voorbeeld--half > div:not(.video) { padding: 0; }
   .uitspraak { font-size: 23px; line-height: 31px; grid-template-columns: 36px minmax(0, 1fr); }
   .uitspraak::before { width: 26px; height: 26px; }
   .kanskop h1 { font-size: 28px; line-height: 33px; }
