@@ -69,16 +69,16 @@ a.tegel:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 3px
   .paneel .p.rust { grid-template-columns: minmax(0, 1fr); border-color: #e2e2e2; color: #5c5c5c; align-content: center; font-size: 18px; }
 }
 
-/* --- Kanspagina: kop als kleurvlak, zo breed als de tekst --- */
-.kanskop {
-  background: var(--c);
-  color: var(--t, #fff);
+/* --- Kanspagina: kop als kleurvlak over de hele schermbreedte, inhoud uitgelijnd met de tekst --- */
+.kanskop { background: var(--c); color: var(--t, #fff); margin-top: 6px; }
+.kanskop .wrap {
+  width: min(1030px, calc(100% - 40px));
+  margin: auto;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 150px;
   gap: 24px;
   align-items: center;
-  padding: 30px 34px;
-  margin: 10px 0 26px;
+  padding: 34px 0;
 }
 .kanskop .label { font-size: 17px; line-height: 22px; font-weight: 500; text-transform: uppercase; letter-spacing: .03em; margin: 0 0 8px; }
 .kanskop h1 { color: inherit; font-size: 44px; line-height: 50px; margin: 0; }
@@ -89,6 +89,9 @@ a.tegel:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 3px
 .kanspagina .content > h2 { display: flex; align-items: center; gap: 14px; }
 .kanspagina .content > h2::before { content: ""; width: 16px; height: 16px; flex: none; background: var(--c); }
 
+/* Links in de lichtblauwe blokken: PZH-donkergroen, want gewoon groen haalt op lichtblauw geen 4,5:1 */
+.content .voorbeeld a:not(.tegel) { color: var(--pzh-donkergroen); }
+
 /* Plek voor tekst die nog komt (fotoblok) */
 .leeg { color: #5c5c5c; font-style: italic; }
 
@@ -97,7 +100,7 @@ a.tegel:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 3px
   .logobar { padding-right: 10px; }
   .logo-link img { height: 56px; width: auto; }
   .topnav { flex-direction: column; align-items: flex-end; }
-  .topnav a { padding: 2px 0; font-size: 15px; line-height: 22px; white-space: nowrap; }
+  .topnav a { padding: 2px 0; font-size: 15px; line-height: 20px; text-align: right; }
   .topnav a:not(:first-child) { display: block; }
   .topnav a.icon { display: none; }
   .overzicht h1 { font-size: 34px; line-height: 38px; }
@@ -111,9 +114,20 @@ a.tegel:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 3px
   .tegels.klein .tegel .tt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .tegels.klein .tegel svg { width: 60%; }
   .tegels.klein .tegel svg.breed { width: 80%; }
-  .kanskop { grid-template-columns: minmax(0, 1fr) 60px; gap: 14px; padding: 20px 18px; align-items: start; }
+  .kanskop .wrap { grid-template-columns: minmax(0, 1fr) 60px; gap: 14px; padding: 20px 10px; align-items: start; width: auto; }
   .kanskop .label { font-size: 14px; margin-bottom: 4px; }
   .kanskop h1 { font-size: 28px; line-height: 33px; }
   .kanskop svg, .kanskop svg.breed { width: 60px; }
+}
+/* Lijsten (Eerdere snelstudies, Verder lezen) op de telefoon: klein vierkant beeld links, titel ernaast */
+@media (max-width: 590px) {
+  .item-list--smal .item, .leesmeer .item { flex-direction: row; align-items: flex-start; }
+  .item-list--smal .item-left, .leesmeer .item-left { flex: 0 0 92px; max-width: 92px; min-width: 0; padding: 12px 0 12px 12px; align-items: flex-start; }
+  .item-list--smal .item-left img, .leesmeer .item-left img { width: 80px; height: 80px; max-height: none; object-fit: cover; }
+  .item-list--smal .item-right, .leesmeer .item-right { flex: 1; min-width: 0; padding: 10px 12px; }
+  .item-list--smal .item-right h3, .leesmeer .item-right h3 { font-size: 18px; line-height: 24px; margin: 0 0 4px; }
+  .item-list--smal .item-right p, .leesmeer .leesmeer-tekst { font-size: 16px; line-height: 22px; margin: 0 0 4px; }
+  .leesmeer .leesmeer-kop { font-size: 14px; line-height: 20px; margin: 0 0 2px; }
+  .item-list--smal { gap: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .tegel { transition: none; } }

@@ -11,7 +11,7 @@ Smart mobility gaat in de kern over slimme technologie waarmee verkeer soepeler,
 </figure>
 <div markdown="1">
 
-### <span class="leeg">Kop volgt</span>
+## <span class="leeg">Kop volgt</span>
 
 <span class="leeg">Hier komt nog tekst bij de foto.</span>
 

@@ -13,7 +13,7 @@ Decennialang hebben schaalvergroting en centralisatie (van voorzieningen zoals w
 </figure>
 <div markdown="1">
 
-### <span class="leeg">Kop volgt</span>
+## <span class="leeg">Kop volgt</span>
 
 <span class="leeg">Hier komt nog tekst bij de foto.</span>
 

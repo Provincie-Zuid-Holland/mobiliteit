@@ -11,7 +11,7 @@ Snel van A naar B. Naar school, naar het werk, naar vrienden. We investeren flin
 </figure>
 <div markdown="1">
 
-### <span class="leeg">Kop volgt</span>
+## <span class="leeg">Kop volgt</span>
 
 <span class="leeg">Hier komt nog tekst bij de foto.</span>
 

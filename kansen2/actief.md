@@ -11,7 +11,7 @@ Steeds meer overheden omarmen prioriteit voor de actieve vervoerwijzen lopen & f
 </figure>
 <div markdown="1">
 
-### <span class="leeg">Kop volgt</span>
+## <span class="leeg">Kop volgt</span>
 
 <span class="leeg">Hier komt nog tekst bij de foto.</span>
 

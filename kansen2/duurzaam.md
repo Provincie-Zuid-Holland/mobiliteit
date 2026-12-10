@@ -13,7 +13,7 @@ Het overgrote deel van de voer- en vaartuigen in Zuid-Holland gebruikt nog fossi
 </figure>
 <div markdown="1">
 
-### <span class="leeg">Kop volgt</span>
+## <span class="leeg">Kop volgt</span>
 
 <span class="leeg">Hier komt nog tekst bij de foto.</span>
 

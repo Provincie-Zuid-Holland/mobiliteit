@@ -11,7 +11,7 @@ Je hoeft niet overal een fiets te hebben, maar wilt misschien wel overal een fie
 </figure>
 <div markdown="1">
 
-### <span class="leeg">Kop volgt</span>
+## <span class="leeg">Kop volgt</span>
 
 <span class="leeg">Hier komt nog tekst bij de foto.</span>
 

@@ -20,30 +20,33 @@
     </script>
   </head>
   <body class="{% if k %}kanspagina{% else %}overzicht{% endif %}"{% if k %} style="--c:{{ k.kleur }};--t:{{ k.tekst }}"{% endif %}>
-    <div class="logobar">
+    <header class="logobar">
       <a href="/mobiliteit/kansen2/" class="logo-link">
         <img src="/mobiliteit/img/PZHlogo253x84.png" alt="Provincie Zuid-Holland, naar Kansen voor Zuid-Holland" width="253" height="84">
       </a>
-      <div class="topnav" id="myTopnav">
+      <nav class="topnav" id="myTopnav" aria-label="Menu">
         {% if k %}<a href="/mobiliteit/kansen2/">Kansen voor Zuid-Holland</a>{% endif %}
         <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
         <a href="javascript:void(0);" class="icon" onclick="menuFunction()"><span class="material-icons">dehaze</span></a>
-      </div>
-    </div>
-    <div class="content" id="content">
+      </nav>
+    </header>
+    <main>
       {%- if k %}
-      <div class="kanskop">
+      <div class="kanskop"><div class="wrap">
         <div>{% if k.lang != k.kort %}<p class="label">{{ k.kort }}</p>{% endif %}<h1>{{ k.lang }}</h1></div>
         {% include kansicoon.html i=k.icoon %}
-      </div>
-      {%- else %}
-      <h1>{{ page.kop | default: page.title | escape }}</h1>
+      </div></div>
       {%- endif %}
+    <div class="content" id="content">
+      {%- unless k %}
+      <h1>{{ page.kop | default: page.title | escape }}</h1>
+      {%- endunless %}
       {{ content }}
       {%- if k %}
       <div class="alletegels">{% include kanstegels.html klein=true huidig=page.kans %}</div>
       {%- endif %}
     </div>
+    </main>
     <script>
       // Overzicht: vak onder de tegels toont de samenvatting van de kans onder de muis (of met Tab)
       (function () {
@@ -53,6 +56,8 @@
           t.addEventListener('mouseenter', function () { zet(t.dataset.slug); });
           t.addEventListener('focus', function () { zet(t.dataset.slug); });
         });
+        // Esc sluit het vak (WCAG 1.4.13): terug naar de rusttekst
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zet(''); });
       })();
     </script>
   </body>

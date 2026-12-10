@@ -13,7 +13,7 @@ Om de kansen voor mobiliteit optimaal te benutten en effectief beleid te maken, 
 </figure>
 <div markdown="1">
 
-### <span class="leeg">Kop volgt</span>
+## <span class="leeg">Kop volgt</span>
 
 <span class="leeg">Hier komt nog tekst bij de foto.</span>
 

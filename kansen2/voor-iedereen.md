@@ -11,7 +11,7 @@ Als voetganger met een beperking loop je regelmatig tegen obstakels aan. Niet ie
 </figure>
 <div markdown="1">
 
-### <span class="leeg">Kop volgt</span>
+## <span class="leeg">Kop volgt</span>
 
 <span class="leeg">Hier komt nog tekst bij de foto.</span>
 
