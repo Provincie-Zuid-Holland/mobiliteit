@@ -1,17 +1,21 @@
 ---
-layout: pzh
+layout: kansen
 title: Duurzaam & schoon vervoer (mensen & goederen)
-header_image: /mobiliteit/kansen/img/kop-duurzaam-clinsh.jpg
-header_alt: "Een beladen containerschip vaart over de rivier, langs zandplaten en uiterwaarden met een stad aan de horizon. Beeld: CLINSH."
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: duurzaam
 ---
-<p class="ondertitel">Kans 8 van negen kansen voor bereikbaarheid</p>
+
+<div class="beeldtekst">
+<figure class="fig">
+  <img src="/mobiliteit/kansen/img/kop-duurzaam-clinsh.jpg" alt="Een beladen containerschip vaart over de rivier, langs zandplaten en uiterwaarden met een stad aan de horizon." loading="lazy">
+  <figcaption>Beeld: CLINSH</figcaption>
+</figure>
+<div markdown="1">
 
 Het overgrote deel van de voer- en vaartuigen in Zuid-Holland gebruikt nog fossiele brandstoffen. Dat veroorzaakt het broeikasgas CO₂ en schadelijk fijnstof en stikstofoxiden (NOx). De ambitie is om met grote stappen naar nul uitstoot te gaan, uiterlijk in 2050. Auto's, bussen, bestelwagens, vrachtwagens en schepen: die kunnen allemaal vooruit op elektriciteit. Inmiddels hebben al vijf Zuid-Hollandse gemeenten een zero-emissiezone ingevoerd: Delft, Den Haag, Gouda, Leiden en Rotterdam. Alphen aan den Rijn volgt op 1 januari 2027.
 [www.opwegnaarzes.nl](https://www.opwegnaarzes.nl/)
+
+</div>
+</div>
 
 Er komen nieuwe soorten kleine lichte voertuigen (light electric vehicles of LEV's) voor het vervoer van mensen (BSO-bus, e-bakfiets, e-step) en goederen (e-cargobike, microbusjes). Om de lucht schoner te maken stellen steeds meer steden zero-emissiezones in voor vrachtverkeer. Overheden trekken deze transitie: Europese Unie, Rijk, provincies en gemeenten. Zij maken het beleid en geven zelf het goede voorbeeld door hun wagenparken te vergroenen. Zo wordt er hard gewerkt aan de [laadinfrastuctuur, in het bijzonder voor bedrijven](http://www.zuid-holland.nl/elektrischladen).
 
@@ -56,5 +60,3 @@ Waarom zou je alles vervoeren met vrachtwagens en het bevoorraden van winkels al
 ## Verder lezen
 
 {% include leesmeer.html kop="Lees meer" title="nog aanmaken" tekst="nog aanmaken" url="#" image="/mobiliteit/kansen/img/eerdere/negen-kansen.jpg" %}
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

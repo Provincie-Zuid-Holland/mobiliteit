@@ -1,16 +1,19 @@
 ---
-layout: pzh
+layout: kansen
 title: Ruim baan voor openbaar vervoer & publieke mobiliteit
-header_image: /mobiliteit/kansen/img/kop-ov.jpg
-focus: 50% 45%
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: ov
 ---
-<p class="ondertitel">Kans 3 van negen kansen voor bereikbaarheid</p>
+
+<div class="beeldtekst">
+<figure class="fig">
+  <img src="/mobiliteit/kansen/img/kop-ov.jpg" style="object-position:30% 50%" alt="Ruim baan voor openbaar vervoer & publieke mobiliteit" loading="lazy">
+</figure>
+<div markdown="1">
 
 Snel van A naar B. Naar school, naar het werk, naar vrienden. We investeren flink in goed openbaar vervoer. Als alles goed op elkaar aansluit kan iedereen een snelle, veilige en duurzame reis van deur tot deur maken: lopend, op de fiets, met het openbaar vervoer, per auto of een combinatie daarvan. De kracht van het openbaar vervoer is het bundelen van individuele ritten tot collectieve stromen. Dat scheelt ruimte op de weg en in steden, levert veiliger verkeer op en is beter voor het milieu.
+
+</div>
+</div>
 
 Voor OV-reizigers is het voordeel dat ze hun reistijd nuttig kunnen besteden: in bus, tram, metro en trein kun je dingen doen die in de auto niet mogen: appen, e-mail beantwoorden, lezen, scrollen, werken of gewoon een dutje doen.
 
@@ -44,7 +47,7 @@ Snellere bussen die stoppen op minder haltes verhogen de effectieve snelheid van
 </div>
 
 <div class="voorbeeld voorbeeld--media">
-<figure class="fig">
+<figure class="fig fig--heel">
   <img src="/mobiliteit/kansen/img/busbaan-bord-f17.svg" alt="Belgisch verkeersbord F17: busbaan" loading="lazy">
   <figcaption>Afbeelding: <a href="https://nl.wikipedia.org/wiki/Busbaan#/media/Bestand:Belgian_road_sign_F17.svg">Vascer</a>, via <a href="https://commons.wikimedia.org/wiki/Main_Page">Wikimedia Commons</a></figcaption>
 </figure>
@@ -64,7 +67,7 @@ Bij buslijnen gebeurde dat vooral door lijnen te 'strekken' (rechter te trekken)
 
 <div class="voorbeeld voorbeeld--media">
 <figure class="fig">
-  <img src="/mobiliteit/kansen/img/zuidtangent-hoofddorp.jpg" alt="Zuidtangent-bus bij station Hoofddorp" loading="lazy">
+  <img src="/mobiliteit/kansen/img/zuidtangent-hoofddorp.jpg" style="object-position:75% 50%" alt="Zuidtangent-bus bij station Hoofddorp" loading="lazy">
   <figcaption>Afbeelding: <a href="https://nl.wikipedia.org/wiki/Hoogwaardig_openbaar_vervoer#/media/Bestand:Zuidtangent_Bus_Hoofddorp.jpg">Willem_90</a>, Wikimedia Commons</figcaption>
 </figure>
 <div markdown="1">
@@ -85,7 +88,7 @@ Enkele hoofdlijnen van de provinciale OV-visie 'Naar onweerstaanbaar openbaar ve
 - In nieuwe gebieden en bij herinrichting van wijken staat het STOMP-principe centraal voor het verduurzamen van mobiliteit en verdelen van schaarse ruimte. Vooral het herinrichtenvan parkeerruimte in stedelijk gebied helpt mensen kiezen voor Stappen, Trappen en OV.
 
 <div class="voorbeeld voorbeeld--media">
-<figure class="fig">
+<figure class="fig fig--heel">
   <img src="/mobiliteit/kansen/img/praatplaat-publieke-mobiliteit.jpg" alt="Praatplaat publieke mobiliteit" loading="lazy">
   <figcaption>Praatplaat publieke mobiliteit (IPO & DOVA)</figcaption>
 </figure>
@@ -117,5 +120,3 @@ Bedenk dat publieke mobiliteit nog in de kinderschoenen staat en meer inspanning
 {% include leesmeer.html title="OV verbreden naar publiek vervoer (2024)" url="https://provincie-zuid-holland.github.io/mobiliteit/snelstudie/ov.html" image="/mobiliteit/kansen/img/eerdere/publiek-vervoer.jpg" %}
 
 {% include leesmeer.html title="Sneller reizen met de bus in Zuid-Holland" url="https://www.zuid-holland.nl/actueel/kennis-zuid-holland/onderzoeken-1/overzicht-onderzoeken/snelstudie-sneller-reizen-bus-zuid-holland/" image="/mobiliteit/kansen/img/eerdere/sneller-met-de-bus.jpg" %}
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

@@ -1,10 +1,11 @@
 ---
+tegelstijl: blokken
 layout: pzh
 title: Herzien Omgevingsbeleid
 kop: "Ambitie Bereikbaar Zuid-Holland"
 header_image: /mobiliteit/img/zandmotorstrand.jpg
 menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
+    <a href="/mobiliteit/kansen/">Kansen voor Zuid-Holland</a>
     <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
 
 ---
@@ -67,4 +68,3 @@ Door de veranderingen op het gebied van mobiliteit, wonen, energie en werken die
 Het volledige beleid staat in [het Omgevingsbeleid van Zuid-Holland](https://omgevingsbeleid.zuid-holland.nl/).
 </div>
 
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

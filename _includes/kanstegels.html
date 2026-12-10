@@ -1,5 +1,5 @@
 {%- comment -%}
-De tien kansen als vierkante tegels (kansen2/).
+De tien kansen als vierkante tegels (kansen/).
 Gebruik: {% include kanstegels.html %}  of  {% include kanstegels.html klein=true huidig=page.kans %}
 {%- endcomment -%}
 <nav class="tegels{% if include.klein %} klein{% endif %}" aria-label="De kansen">
@@ -7,7 +7,7 @@ Gebruik: {% include kanstegels.html %}  of  {% include kanstegels.html klein=tru
 {%- if k.slug == include.huidig %}
   <span class="tegel" aria-current="page" style="--c:{{ k.kleur }};--t:{{ k.tekst }}"><span class="tt">{{ k.kort }}</span>{% include kansicoon.html i=k.icoon %}</span>
 {%- else %}
-  <a class="tegel" href="/mobiliteit/kansen2/{{ k.slug }}.html" data-slug="{{ k.slug }}" style="--c:{{ k.kleur }};--t:{{ k.tekst }}"><span class="tt">{{ k.kort }}</span>{% include kansicoon.html i=k.icoon %}</a>
+  <a class="tegel" href="/mobiliteit/kansen/{{ k.slug }}.html" data-slug="{{ k.slug }}" style="--c:{{ k.kleur }};--t:{{ k.tekst }}"><span class="tt">{{ k.kort }}</span>{% include kansicoon.html i=k.icoon %}</a>
 {%- endif -%}
 {%- endfor %}
 </nav>

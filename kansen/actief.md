@@ -1,16 +1,19 @@
 ---
-layout: pzh
+layout: kansen
 title: Prioriteit voor lopen & fietsen
-header_image: /mobiliteit/kansen/img/kop-actief.jpg
-focus: 50% 20%
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: actief
 ---
-<p class="ondertitel">Kans 2 van negen kansen voor bereikbaarheid</p>
+
+<div class="beeldtekst">
+<figure class="fig">
+  <img src="/mobiliteit/kansen/img/kop-actief.jpg" style="object-position:40% 50%" alt="Prioriteit voor lopen & fietsen" loading="lazy">
+</figure>
+<div markdown="1">
 
 Steeds meer overheden omarmen prioriteit voor de actieve vervoerwijzen lopen & fietsen, vooral in de bebouwde omgeving. Denk aan aantrekkelijke, groene en veilige loop- en (door)fietsroutes en aan voldoende mogelijkheden en ruimte om fietsen veilig te stallen. Lopen en fietsen is gezond, schoon en stil. Op het platteland blijft de auto belangrijk, omdat lopen, fietsen en OV in dunbevolkte gebieden lang niet altijd een reëel alternatief vormen.
+
+</div>
+</div>
 
 ## Ruimte voor lopen
 
@@ -64,7 +67,7 @@ Steeds meer gemeenten geven voorrang aan lopen en fietsen. In het filmpje hierna
 </div>
 
 <div class="voorbeeld voorbeeld--media">
-<figure class="fig">
+<figure class="fig fig--heel">
   <img src="/mobiliteit/kansen/img/rotterdam-walks.jpg" alt="Kaart uit Rotterdam Loopt" loading="lazy">
   <figcaption>Uit: Rotterdam Loopt</figcaption>
 </figure>
@@ -82,7 +85,7 @@ De Coolsingel ging van twee keer twee rijstroken naar twee keer één: ruimte vo
 </div>
 
 <div class="voorbeeld voorbeeld--media">
-<figure class="fig">
+<figure class="fig fig--heel">
   <img src="/mobiliteit/kansen/img/van-a-naar-f.jpg" alt="Illustratie: van fietspad naar doorfietsroute" loading="lazy">
   <figcaption>Illustratie: DTV Consultants</figcaption>
 </figure>
@@ -96,7 +99,7 @@ De Coolsingel ging van twee keer twee rijstroken naar twee keer één: ruimte vo
 </div>
 
 <div class="voorbeeld voorbeeld--media">
-<figure class="fig">
+<figure class="fig fig--heel">
   <img src="/mobiliteit/kansen/img/singelpark-leiden.jpg" alt="Het Singelpark in Leiden" loading="lazy">
   <figcaption>Het Singelpark in Leiden -- Afbeelding: <a href="https://lokaleregelgeving.overheid.nl/CVDR756299/1">Omgevingsvisie Leiden 2040</a></figcaption>
 </figure>
@@ -126,5 +129,3 @@ Vergroenen van de openbare ruimte maakt lopen en fietsen aantrekkelijker. Steden
 - Hoe je gedrag verandert (van auto naar lopen, fietsen en OV) staat beschreven in ['Promoting Mobility Behaviour Change'](https://walk21.com/wp-content/uploads/2019/12/ONLINE__Promoting_Mobility_Behaviour_Change_20_JUNE_2019.pdf) van Walk21 (pdf, 2019)
 
 </div>
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

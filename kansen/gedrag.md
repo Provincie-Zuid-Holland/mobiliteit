@@ -1,22 +1,26 @@
 ---
-layout: pzh
+layout: kansen
 title: Veranderingen draaien om gedrag
-header_image: /mobiliteit/kansen/img/kop-gedrag.jpg
-focus: 50% 15%
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: gedrag
 ---
-<p class="ondertitel">Bij alle negen kansen speelt gedrag een hoofdrol</p>
+<p class="ondertitel">Bij alle kansen speelt gedrag een hoofdrol</p>
+
+<div class="beeldtekst">
+<figure class="fig">
+  <img src="/mobiliteit/kansen/img/kop-gedrag.jpg" style="object-position:60% 50%" alt="Veranderingen draaien om gedrag" loading="lazy">
+</figure>
+<div markdown="1">
 
 Om de kansen voor mobiliteit optimaal te benutten en effectief beleid te maken, moeten we in alle stadia van beleidsvorming rekening houden met menselijk gedrag. We moeten ons bewust zijn dat mensen zich niet altijd rationeel gedragen en dat er geen verandering kan plaatsvinden zonder mensen mee te krijgen.
+
+</div>
+</div>
 
 Nu vinden we het dragen van een autogordel normaal en het roken van sigaretten ongezond. Dat was vroeger anders. Het maatschappelijke beeld van wat normaal en wat belangrijk is, verandert voortdurend. Daarmee verandert ook ons gedrag. Soms gaat dat vanzelf, maar soms kunnen we (de overheid, bedrijven en particulieren) een handje helpen. Denk aan grote gedragscampagnes zoals BOB of Nix \<18 die ons collectieve alcoholgedrag veranderd hebben. Maar ook op kleine(re) schaal kan gedrag veranderd worden.
 
 Gedragsverandering kan ook plaatsvinden doordat alternatieven de 'makkelijkere' keuze worden. Bedenk je maar eens wat er zou gebeuren als biologisch vlees goedkoper zou worden dan kiloknallers. Of als je route naar werk, door een nieuwe bushalte in je buurt en gratis OV, een stuk makkelijker en goedkoper wordt dan met de auto.
 
-<div class="voorbeeld voorbeeld--geel" markdown="1">
+<div class="voorbeeld voorbeeld--vlak" markdown="1">
 
 ## Samen houden we Zuid-Holland bereikbaar
 
@@ -133,5 +137,3 @@ Het OV kan gestimuleerd worden door het onder de aandacht te brengen met campagn
 {% include leesmeer.html kop="Lees meer in het interview" title="Gewoontes doorbreken voor een groene wereld" tekst="Klimaatpsycholoog Gerdien de Vries (TU Delft) onderzoekt waarom we duurzaam gedrag wel belangrijk vinden, maar oude gewoontes toch moeilijk loslaten." url="https://www.tudelft.nl/stories/articles/gewoontes-doorbreken-voor-een-groene-wereld" image="/mobiliteit/kansen/img/eerdere/gerdien-de-vries.jpg" %}
 
 {% include leesmeer.html title="Hoe verleiden we reizigers om slimmer (dan met een auto) te reizen?" url="https://www.zuid-holland.nl/publish/pages/27681/hoeverleidenwereizigersomslimmertereizen.pdf" image="/mobiliteit/kansen/img/eerdere/slimmer-reizen.jpg" %}
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

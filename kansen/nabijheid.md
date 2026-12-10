@@ -1,15 +1,20 @@
 ---
-layout: pzh
+layout: kansen
 title: Zorg voor voorzieningen dichtbij
-header_image: /mobiliteit/kansen/img/kop-nabijheid.jpg
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: nabijheid
 ---
 <p class="ondertitel">Een pleidooi om de trend van het vergroten van afstanden te doorbreken.</p>
 
+<div class="beeldtekst">
+<figure class="fig fig--heel">
+  <img src="/mobiliteit/kansen/img/kop-nabijheid.jpg" alt="Zorg voor voorzieningen dichtbij" loading="lazy">
+</figure>
+<div markdown="1">
+
 Decennialang hebben schaalvergroting en centralisatie (van voorzieningen zoals winkels, gezondheidszorg) en het scheiden van wonen en werken ervoor gezorgd dat mensen vaker en verder moesten gaan reizen. Dat proces gaat nog steeds door, versterkt door een toename van autobezit en digitalisering (waaronder internetwinkelen). De mobiliteitssector heeft de gevolgen hiervan altijd opgevangen door te zorgen dat steeds meer mensen zich sneller kunnen verplaatsen (bijvoorbeeld door het aanleggen van wegen en uitbreiding van OV).
+
+</div>
+</div>
 
 Het wordt echter steeds lastiger om dit op te vangen met extra infrastructuur omdat ruimte en geld voor nieuwe infra zeer schaars zijn en omgevingsfactoren steeds belangrijker worden. Bovendien is veel infra (zoals bruggen) aan groot onderhoud toe wat de komende jaren voor veel kosten, hinder en files gaat zorgen. Tel daarbij op dat het door bevolkingsgroei en grootschalige woningbouw steeds drukker wordt in Zuid-Holland, en de noodzaak voor verandering is duidelijk. De beweging van centralisatie en verbeteren van wegen is een cirkel die zichzelf versterkt.
 
@@ -19,9 +24,7 @@ Het gaat erom de trend van steeds grotere afstanden te keren en te kijken hoe we
 
 Daarom pleiten we ervoor om fundamenteel anders naar bereikbaarheid te kijken: Niet langer alleen een mobiliteitssector die het maar op moet lossen met meer en snellere infrastructuur, maar een breed maatschappelijk debat over een toekomstbestendige ruimtelijke ordening en over planologische, economische en fiscale mogelijkheden voor nabijheid (waarin mobiliteit niet de sluitpost van beleid is).
 
-<div class="voorbeeld">
 <p class="uitspraak">Goede bereikbaarheid van voorzieningen moet niet afgewenteld worden op de mobiliteitssector</p>
-</div>
 
 We realiseren ons dat de mobiliteitsmensen vaak niet aan de lat staan voor de ruimtelijke ordening, maar dat anderen (departementen, gemeentelijke afdelingen) hier belangrijke spelers zijn die voor een koerswijziging zouden kunnen zorgen. Het is dan ook een oproep aan mobiliteitsmensen om niet lijdzaam toe te zien hoe steeds onmogelijkere mobiliteitsopgaven op hun bordje worden geschoven, maar om het brede maatschappelijke debat aan te zwengelen dat een slimme (steden)bouw en ruimtelijke ordening cruciaal zijn om Zuid-Holland bereikbaar te houden.
 
@@ -75,5 +78,3 @@ Meer informatie [kenniszuidholland@pzh.nl](mailto:kenniszuidholland@pzh.nl) en [
 {% include leesmeer.html title="De ideale woonwijk, nabij voorzieningen en OV" url="https://www.zuid-holland.nl/actueel/kennis-zuid-holland/onderzoeken-1/overzicht-onderzoeken/snelstudie-ideale-woonwijk-nabij-voorzieningen-ov/" image="/mobiliteit/kansen/img/eerdere/ideale-woonwijk.jpg" %}
 
 {% include leesmeer.html kop="Lees meer in het verhaal" title="Bouwen aan een gezonde, toekomstbestendige leefomgeving" tekst="Een veerkrachtige stad ontstaat als we positieve gezondheid leidend maken in hoe we ruimte vormgeven." url="https://storymaps.arcgis.com/stories/15d0019ae9214b5282e9fbac67f0b2a8" image="/mobiliteit/kansen/img/eerdere/gezonde-leefomgeving-storymap.jpg" %}
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

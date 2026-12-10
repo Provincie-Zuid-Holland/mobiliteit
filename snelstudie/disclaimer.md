@@ -1,4 +1,5 @@
 ---
+tegelstijl: true
 layout: pzh
 title: Snelstudie disclaimer
 header_image: /mobiliteit/img/zandmotorstrand.jpg

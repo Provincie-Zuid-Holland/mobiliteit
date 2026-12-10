@@ -1,15 +1,19 @@
 ---
-layout: pzh
+layout: kansen
 title: Slimme mobiliteit
-header_image: /mobiliteit/kansen/img/kop-smart.jpg
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: smart
 ---
-<p class="ondertitel">Kans 9 van negen kansen voor bereikbaarheid</p>
+
+<div class="beeldtekst">
+<figure class="fig">
+  <img src="/mobiliteit/kansen/img/kop-smart.jpg" style="object-position:25% 50%" alt="Slimme mobiliteit" loading="lazy">
+</figure>
+<div markdown="1">
 
 Smart mobility gaat in de kern over slimme technologie waarmee verkeer soepeler, veiliger en efficiënter over de (bestaande) infrastructuur beweegt. Denk aan verkeersmanagement voor 'groene golven', de kortste brugopeningen en minder hinder bij werkzaamheden. Of denk aan zelfrijdende auto's, bussen, metro's, vrachtwagens en autonome vaartuigen. Slimme mobiliteit helpt ons verkeer aantrekkelijker, duurzamer, schoner en toegankelijker te maken, ook door alternatieven als lopen, fietsen en OV actiever onder de aandacht van automobilisten te brengen.
+
+</div>
+</div>
 
 Daarmee verschuift ook de rol van de wegbeheerder. Steeds meer processen worden geautomatiseerd: systemen voorspellen en handelen zelfstandig, de wegbeheerder houdt toezicht en stuurt op afstand bij waar dat nodig is. Zo kan dat eruitzien:
 
@@ -40,7 +44,7 @@ In het verlengde van smart mobility ligt Mobility as a Service (MaaS): mobilitei
 In Antwerpen bestaat al zo'n platform: op [Slim naar Antwerpen](https://www.slimnaarantwerpen.be/nl/home) plan je je reis met alle vervoersmiddelen samen.
 
 <div class="voorbeeld voorbeeld--media">
-<figure class="fig">
+<figure class="fig fig--heel">
   <img src="/mobiliteit/kansen/img/fietsapp-dassozgefietst.jpg" alt="Drie schermen van de fietsapp Da's zo gefietst: fietsprestaties, beloningen en winkel" loading="lazy">
   <figcaption>De app Da's zo gefietst (beeld: zuid-holland.nl)</figcaption>
 </figure>
@@ -91,5 +95,3 @@ Bedrijven, overheden en andere organisaties verzamelen steeds meer data. Ook op 
 -   [Smart mobility bij CROW](https://www.crow.nl/Onderwerpen/smart-mobility/): kennis, richtlijnen en praktijkvoorbeelden over slimme mobiliteit
 
 </div>
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

@@ -1,4 +1,4 @@
-<!-- _layouts/kansen2: kansenstudie in tegelstijl. Front matter: kans: <slug> voor een kanspagina, anders overzicht -->
+<!-- _layouts/kansen: kansenstudie in tegelstijl. Front matter: kans: <slug> voor een kanspagina, anders overzicht -->
 {%- if page.kans %}{% assign k = site.data.kanstegels.kansen | where: "slug", page.kans | first %}{% endif -%}
 <!DOCTYPE html>
 <html lang="nl">
@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     <link rel="stylesheet" href="/mobiliteit/css/style.css">
     <link rel="stylesheet" href="/mobiliteit/css/flex.css">
-    <link rel="stylesheet" href="/mobiliteit/css/kansen2.css">
+    <link rel="stylesheet" href="/mobiliteit/css/tegelstijl.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>
       function menuFunction() {
@@ -19,13 +19,13 @@
       }
     </script>
   </head>
-  <body class="{% if k %}kanspagina{% else %}overzicht{% endif %}"{% if k %} style="--c:{{ k.kleur }};--t:{{ k.tekst }}"{% endif %}>
+  <body class="tegelstijl {% if k %}kanspagina{% else %}overzicht{% endif %}"{% if k %} style="--c:{{ k.kleur }};--t:{{ k.tekst }}"{% endif %}>
     <header class="logobar">
-      <a href="/mobiliteit/kansen2/" class="logo-link">
+      <a href="/mobiliteit/kansen/" class="logo-link">
         <img src="/mobiliteit/img/PZHlogo253x84.png" alt="Provincie Zuid-Holland, naar Kansen voor Zuid-Holland" width="253" height="84">
       </a>
       <nav class="topnav" id="myTopnav" aria-label="Menu">
-        {% if k %}<a href="/mobiliteit/kansen2/">Kansen voor Zuid-Holland</a>{% endif %}
+        {% if k %}<a href="/mobiliteit/kansen/">Kansen voor Zuid-Holland</a>{% endif %}
         <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
         <a href="javascript:void(0);" class="icon" onclick="menuFunction()"><span class="material-icons">dehaze</span></a>
       </nav>

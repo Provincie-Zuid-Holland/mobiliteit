@@ -1,6 +1,9 @@
-/* Kansenstudie in tegelstijl (kansen2/). Bovenop style.css + flex.css.
-   Rode draad: vierkante tegels in de kanskleur met wit (of blauw) lijnicoon.
-   Kleuren en iconen per kans: _data/kanstegels.yml. --c = kanskleur, --t = tekstkleur erop. */
+/* Tegelstijl: kansenstudie (layout kansen) en pagina's met layout pzh + tegelstijl in de front matter.
+   Bovenop style.css + flex.css. Rode draad: vierkante tegels in de kanskleur met wit (of blauw) lijnicoon.
+   Kleuren en iconen per kans: _data/kanstegels.yml. --c = kanskleur, --t = tekstkleur erop;
+   zonder kans is dat PZH-blauw. Elementen (kader, beeld, video, rij van drie, vlak, uitspraak, lees meer)
+   zie onderaan; schets: ~/agent/kanstegels/schets/elementen_sjabloon.html */
+:root { --c: #281f6b; --t: #fff; --tegel: min(198px, calc((100vw - 60px) / 5)); }
 
 /* --- Tegels --- */
 .tegels {
@@ -86,13 +89,65 @@ a.tegel:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 3px
 .kanskop svg.breed { width: 150px; }
 
 /* Vierkantje in de kanskleur voor elke H2 in de tekst */
-.kanspagina .content > h2 { display: flex; align-items: center; gap: 14px; }
-.kanspagina .content > h2::before { content: ""; width: 16px; height: 16px; flex: none; background: var(--c); }
+.tegelstijl .content > h2 { display: flex; align-items: center; gap: 14px; }
+.tegelstijl .content > h2::before { content: ""; width: 16px; height: 16px; flex: none; background: var(--c); }
 
-/* Links in de lichtblauwe blokken: PZH-donkergroen, want gewoon groen haalt op lichtblauw geen 4,5:1 */
-.content .voorbeeld a:not(.tegel) { color: var(--pzh-donkergroen); }
+/* ===== Elementen ===== */
 
-/* Plek voor tekst die nog komt (fotoblok) */
+/* Kader (vervangt het lichtblauwe vlak): wit, rand in de kanskleur, over de hele tekstbreedte */
+.voorbeeld { background: #fff; border: 2px solid var(--c); padding: 24px 30px; margin: 32px 0; }
+.voorbeeld--geel, .voorbeeld--grijs { background: #fff; }
+.content .voorbeeld--geel a { color: var(--pzh-groen); }
+
+/* Beeld of video met tekst, samen in het kader (1c). Foto vierkant op tegelmaat; schema's en kaarten
+   (fig--heel) blijven heel en krijgen twee tegels breedte. Uitsnede per foto met object-position. */
+.voorbeeld--media { display: grid; grid-template-columns: var(--tegel) minmax(0, 1fr); gap: 0; padding: 0; align-items: stretch; }
+.voorbeeld--media:has(> .fig--heel) { grid-template-columns: calc(2 * var(--tegel) + 10px) minmax(0, 1fr); }
+.voorbeeld--media.voorbeeld--half { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+.voorbeeld--media > * { min-width: 0; }
+.voorbeeld--media > div:not(.video) { padding: 24px 30px; }
+.voorbeeld--media > .fig, .voorbeeld--media > .video { margin: 0; }
+.fig img { max-width: 100%; }
+.voorbeeld--media > .fig img, .beeldtekst > .fig img { aspect-ratio: 1; width: 100%; object-fit: cover; }
+.voorbeeld--media > .fig--heel img, .beeldtekst > .fig--heel img { aspect-ratio: auto; object-fit: contain; padding: 10px; }
+.voorbeeld--media > .fig figcaption { padding: 0 10px 8px; font-size: 14px; line-height: 19px; }
+.voorbeeld--media > .fig--heel figcaption { padding-top: 0; }
+
+/* Beeld met gewone tekst ernaast, zonder kader (1b). Ook: .voorbeeld.zonderkader */
+.beeldtekst { display: grid; grid-template-columns: var(--tegel) minmax(0, 1fr); gap: 30px; align-items: start; margin: 24px 0 32px; }
+.beeldtekst:has(> .fig--heel) { grid-template-columns: calc(2 * var(--tegel) + 10px) minmax(0, 1fr); }
+.beeldtekst > * { min-width: 0; }
+.beeldtekst > .fig { margin: 0; }
+.beeldtekst > div > :first-child { margin-top: 0; }
+.beeldtekst > div > :last-child { margin-bottom: 0; }
+.beeldtekst figcaption { font-size: 14px; line-height: 19px; margin-top: 6px; }
+.voorbeeld.zonderkader { border: 0; }
+.voorbeeld--media.zonderkader { gap: 30px; }
+.voorbeeld--media.zonderkader > div:not(.video) { padding: 0; }
+
+/* Rij van drie kaders (vervangt de gele blokken) */
+.blokkenrij { gap: 10px; }
+.blokkenrij .blok { background: #fff; border: 2px solid var(--c); padding: 20px 22px; }
+.content .blokkenrij .blok a { color: var(--pzh-groen); }
+
+/* Vlak in de kanskleur: voor één oproep per pagina (class voorbeeld--vlak; was voorbeeld--geel) */
+.voorbeeld--vlak { background: var(--c); color: var(--t); border: 0; }
+.voorbeeld--vlak h2, .voorbeeld--vlak h3, .content .voorbeeld--vlak a { color: inherit; }
+.content .voorbeeld--vlak a { font-weight: 500; }
+
+/* Uitspraak: groot, met een vierkant in de kanskleur */
+.uitspraak { font-family: inherit; font-style: normal; font-weight: 500; font-size: 30px; line-height: 40px; margin: 36px 0;
+  display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 8px; text-wrap: balance; }
+.uitspraak::before { content: ""; width: 40px; height: 40px; background: var(--c); margin-top: 2px; }
+
+/* Lees meer: dezelfde kaartjes als Eerdere snelstudies (wit, grijze rand, ronde hoek) */
+.leesmeer .item { background: #fff; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 2px 4px rgba(0, 0, 0, .05); }
+.leesmeer:hover .item { box-shadow: 0 4px 12px rgba(0, 0, 0, .1); }
+.leesmeer .leesmeer-kop { color: #5c5c5c; font-size: 16px; line-height: 22px; }
+.leesmeer .item-right h3 { font-size: 20px; line-height: 28px; }
+.leesmeer-blok + .leesmeer-blok .leesmeer { margin-top: -6px; }
+
+/* Plek voor tekst die nog komt */
 .leeg { color: #5c5c5c; font-style: italic; }
 
 @media only screen and (max-width: 800px) {
@@ -116,6 +171,18 @@ a.tegel:focus-visible { outline: 3px solid var(--pzh-blauw); outline-offset: 3px
   .tegels.klein .tegel svg.breed { width: 80%; }
   .kanskop .wrap { grid-template-columns: minmax(0, 1fr) 60px; gap: 14px; padding: 20px 10px; align-items: start; width: auto; }
   .kanskop .label { font-size: 14px; margin-bottom: 4px; }
+  :root { --tegel: calc((100vw - 28px) / 2); }
+  .voorbeeld { padding: 18px 20px; }
+  .voorbeeld--media, .voorbeeld--media:has(> .fig--heel), .voorbeeld--media.voorbeeld--half,
+  .beeldtekst, .beeldtekst:has(> .fig--heel) { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .beeldtekst { gap: 16px; }
+  .voorbeeld--media { padding: 0; }
+  .voorbeeld--media > .fig, .beeldtekst > .fig { width: var(--tegel); }
+  .voorbeeld--media > .fig--heel, .beeldtekst > .fig--heel { width: 100%; }
+  .voorbeeld--media > div:not(.video) { padding: 16px 20px 20px; }
+  .voorbeeld--media.zonderkader { gap: 14px; }
+  .uitspraak { font-size: 23px; line-height: 31px; grid-template-columns: 36px minmax(0, 1fr); }
+  .uitspraak::before { width: 26px; height: 26px; }
   .kanskop h1 { font-size: 28px; line-height: 33px; }
   .kanskop svg, .kanskop svg.breed { width: 60px; }
 }

@@ -1,15 +1,19 @@
 ---
-layout: pzh
+layout: kansen
 title: Minder verkeersdoden en -gewonden
-header_image: /mobiliteit/kansen/img/kop-veilig.jpg
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: veilig
 ---
-<p class="ondertitel">Kans 5 van negen kansen voor bereikbaarheid</p>
+
+<div class="beeldtekst">
+<figure class="fig">
+  <img src="/mobiliteit/kansen/img/kop-veilig.jpg" style="object-position:10% 50%" alt="Minder verkeersdoden en -gewonden" loading="lazy">
+</figure>
+<div markdown="1">
 
 Het aantal verkeersdoden en -gewonden stijgt zowel in Nederland als in Zuid-Holland. In 2025 vielen er 112 verkeersdoden in Zuid-Holland, meer dan in 2024 (107) en 2023 (101); daarnaast raken er [jaarlijks ongeveer 6.500 mensen gewond](https://www.zuid-holland.nl/onderwerpen/verkeer-vervoer/wegverkeer/verkeersveiligheid/). Een klein deel (circa 10 procent) valt op provinciale wegen. De rest komt om op gemeentelijke wegen (grootste deel) en autosnelwegen (kleinste deel). De provincie doet altijd onderzoek naar een dodelijk ongeval op een provinciale weg: Bijna altijd ligt een ongeval aan (onveilige) gedrag. De aantallen verkeersslachtoffers stijgen onder andere door een combinatie van meer inwoners, meer ouderen, meer voertuigen, grotere voertuigen, snellere voertuigen, meer snelheidsverschillen en meer afleiding. Om het verkeer veiliger te maken, zijn extra maatregelen nodig: betere wegen (meer 30 km-zones, bredere fietspaden), meer verkeersonderwijs en striktere handhaving. De -- landelijke en provinciale -- ambitie blijft nul verkeersdoden in 2050 ('[Maak een punt van nul](https://www.maakeenpuntvannul.nl/)').
+
+</div>
+</div>
 
 ## Drie sporen (de 3 E's)
 
@@ -98,8 +102,6 @@ Het tussendoel voor 2027 is: maximaal 95 verkeersdoden en 6.242 verkeersgewonden
 
 ## Verder lezen
 
-{% include leesmeer.html kop="Lees meer in het uitvoeringsprogramma" title="Veilig thuiskomen in Zuid-Holland" tekst="Voor alle negen kansen in deze studie geldt: het aantal verkeersslachtoffers mag niet oplopen. Hoe de provincie daaraan werkt staat in het Uitvoeringsprogramma Verkeersveiligheid Zuid-Holland 2021-2030 (pdf)." url="https://www.zuid-holland.nl/publish/pages/28617/uitvoeringsprogrammaverkeersveiligheid2021-2030.pdf" image="/mobiliteit/kansen/img/eerdere/uitvoeringsprogramma.jpg" %}
+{% include leesmeer.html kop="Lees meer in het uitvoeringsprogramma" title="Veilig thuiskomen in Zuid-Holland" tekst="Voor alle kansen in deze studie geldt: het aantal verkeersslachtoffers mag niet oplopen. Hoe de provincie daaraan werkt staat in het Uitvoeringsprogramma Verkeersveiligheid Zuid-Holland 2021-2030 (pdf)." url="https://www.zuid-holland.nl/publish/pages/28617/uitvoeringsprogrammaverkeersveiligheid2021-2030.pdf" image="/mobiliteit/kansen/img/eerdere/uitvoeringsprogramma.jpg" %}
 
 {% include leesmeer.html kop="Lees meer op de website" title="Zuid-Holland maakt een punt van nul" tekst="Het ROV Zuid-Holland is een samenwerking tussen de provincie Zuid-Holland en de Metropoolregio Rotterdam Den Haag met als doel verkeersveilig gedrag te stimuleren." url="https://www.maakeenpuntvannul.nl/over-ons/" image="/mobiliteit/kansen/img/eerdere/rov-zuid-holland.jpg" %}
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

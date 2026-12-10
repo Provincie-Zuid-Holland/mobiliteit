@@ -55,13 +55,15 @@
     #sessionsTable tr:hover { background-color: #f1f1f1; }
     .session-meta { display: none; }
 
-    /* Gele blokken: "sessies volgen" en de pop-up per sessie */
+    /* Kader (tegelstijl, zie css/tegelstijl.css): "sessies volgen" en de pop-up per sessie */
     .geel {
-      background: #f1db7e;
-      border-radius: 10px;
+      background: #fff;
+      border: 2px solid #281f6b;
       padding: 16px 20px;
     }
-    .geel a { color: #004d2e; }
+    /* Vierkantje in PZH-blauw voor elke H2, zoals op de kanspagina's */
+    .content > h2 { display: flex; align-items: center; gap: 14px; }
+    .content > h2::before { content: ""; width: 16px; height: 16px; flex: none; background: #281f6b; }
 
     #overlay {
       display: none;
@@ -109,7 +111,7 @@
     .track svg { width: 56%; height: auto; justify-self: center; align-self: center; }
     .track svg.breed { width: 76%; }
     .track .aantal { font-size: 12px; }
-    .track .aantal.leeg { opacity: .8; font-style: italic; }
+    .track .aantal.leeg { font-style: italic; }
     .tracks.filter .track { opacity: .35; }
     .tracks.filter .track.aan { opacity: 1; outline: 3px solid #16113b; outline-offset: 2px; }
     .filterinfo { font-size: 15px; margin: 0 0 12px; }
@@ -121,8 +123,8 @@
     .groepkop svg { width: 30px; height: 24px; flex: none; }
     .groepkop a { margin-left: auto; color: inherit; font-weight: 400; font-size: 15px; }
     .blokken { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 8px 0 0 28px; }
-    .sessieblok { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: #f6f6f6; border: 0; border-left: 5px solid var(--c); padding: 10px 14px; cursor: pointer; }
-    .sessieblok:hover, .sessieblok:focus-visible { background: #ececec; }
+    .sessieblok { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: #fff; border: 2px solid var(--c); padding: 10px 14px; cursor: pointer; }
+    .sessieblok:hover, .sessieblok:focus-visible { background: #f4f4f4; }
     .sessieblok b { display: block; font-weight: 500; color: #281f6b; line-height: 1.3; }
     .sessieblok span { display: block; font-size: 15px; color: #5c5c5c; margin-top: 3px; }
     .wissel { font-size: 15px; margin: 4px 0 0; }
@@ -204,7 +206,8 @@
     .dark-mode th, .dark-mode td { border-color: white; color: white; }
     .dark-mode th { background-color: #222; }
     .dark-mode #sessionsTable tr:hover { background-color: #333; }
-    .dark-mode .geel, .dark-mode .geel h2 { color: #16113b; }
+    .dark-mode .geel { background: #000; border-color: #fff; }
+    .dark-mode .content > h2::before { background: #fff; }
     .dark-mode .popup.metkans, .dark-mode .popup.metkans h2 { color: #16113b; }
     .dark-mode .tracks.filter .track.aan { outline-color: #fff; }
     .dark-mode .sessieblok { background: #1d1d1d; }
@@ -223,7 +226,7 @@
   <h1>Festival Bereikbaar | Kansen voor Zuid-Holland</h1>
   <p><strong>Dinsdagmiddag 9 februari 2027, provinciehuis Zuid-Holland in Den Haag.</strong></p>
   <p>Dit jaar kijken we tijdens Festival Bereikbaar naar de <strong>kansen voor Zuid-Holland</strong>. Er komen een kwart miljoen woningen bij, de economie groeit en veel wegen en bruggen moeten op de schop. Al die veranderingen zorgen voor grote uitdagingen, maar geven ook kansen om zaken anders aan te pakken. Daarover gaat de editie van 2027.</p>
-  <p>Met korte pitches en meer dan 25 interactieve deelsessies ben je snel up-to-date. We richten ons daarbij op de toekomst. <a href="https://www.linkedin.com/in/daan-zieren-710565227/" target="_blank">Daan Zieren</a>, de nieuwe directeur van Rover, neemt ons mee in de wensen van een grote groep reizigers: jonge mensen. Natuurlijk komen ook de thema's uit de studie <a href="kansen/">Negen kansen voor bereikbaarheid</a> aan bod: voorzieningen dichtbij, lopen en fietsen, openbaar en flexibel vervoer, deelvervoer en hubs, veiligheid, slimme en duurzame mobiliteit. Maar wat we precies gaan doen, bepaal jij. Je bent van harte welkom om zelf een sessie te verzorgen (zie de <a href="festival-sprekers-info">informatie voor sprekers</a> en neem contact met ons op via <a href="mailto:kenniszuidholland@pzh.nl">kenniszuidholland@pzh.nl</a>).</p>
+  <p>Met korte pitches en meer dan 25 interactieve deelsessies ben je snel up-to-date. We richten ons daarbij op de toekomst. <a href="https://www.linkedin.com/in/daan-zieren-710565227/" target="_blank">Daan Zieren</a>, de nieuwe directeur van Rover, neemt ons mee in de wensen van een grote groep reizigers: jonge mensen. Natuurlijk komen ook de thema's uit de studie <a href="kansen/">Kansen voor Zuid-Holland</a> aan bod: voorzieningen dichtbij, lopen en fietsen, openbaar en flexibel vervoer, deelvervoer en hubs, veiligheid, slimme en duurzame mobiliteit. Maar wat we precies gaan doen, bepaal jij. Je bent van harte welkom om zelf een sessie te verzorgen (zie de <a href="festival-sprekers-info">informatie voor sprekers</a> en neem contact met ons op via <a href="mailto:kenniszuidholland@pzh.nl">kenniszuidholland@pzh.nl</a>).</p>
 
   <h2>Programma</h2>
   <table>

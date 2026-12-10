@@ -1,16 +1,19 @@
 ---
-layout: pzh
+layout: kansen
 title: Mobiliteit voor iedereen
-header_image: /mobiliteit/kansen/img/kop-voor-iedereen-rover.jpg
-focus: 50% 45%
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: voor-iedereen
 ---
-<p class="ondertitel">Kans 6 van negen kansen voor bereikbaarheid</p>
+
+<div class="beeldtekst">
+<figure class="fig">
+  <img src="/mobiliteit/kansen/img/kop-voor-iedereen-rover.jpg" style="object-position:30% 50%" alt="Mobiliteit voor iedereen" loading="lazy">
+</figure>
+<div markdown="1">
 
 Als voetganger met een beperking loop je regelmatig tegen obstakels aan. Niet iedereen durft te fietsen. Mensen voelen zich soms onveilig op straat of in het OV. Sommige parkeergarages voelen eng. En niet elk huishouden heeft genoeg geld voor een fiets, het OV of de auto. Maar iedereen moet kunnen meedoen: naar school, studie of werk. Iedereen moet naar de dokter of de winkel of wil naar het park, sportveld of theater. Daarom moet er voor iedereen geschikte, dus inclusieve mobiliteit zijn. Aandachtspunten zijn:
+
+</div>
+</div>
 
 ## Lopen
 
@@ -50,5 +53,3 @@ Het bestrijden van vervoerarmoede begint met bewustzijn bij overheden. Maatregel
 {% include leesmeer.html kop="Lees meer in het artikel" title="Hoe maak je vervoersarmoede zichtbaar met verkeersmodellen? (2026)" tekst="De gemeenten Almere en Amsterdam, Goudappel en Dat.mobility vertaalden gesprekken met bewoners naar data, zodat vervoersarmoede ook in verkeersmodellen meetbaar wordt." url="https://www.mobiliteit.nl/beleid/2026/03/20/onderzoek-hoe-maak-je-vervoersarmoede-zichtbaar-met-verkeersmodellen/" image="/mobiliteit/kansen/img/eerdere/vervoersarmoede-verkeersmodellen.jpg" %}
 
 {% include leesmeer.html kop="Lees meer op de website" title="Van A naar Nergens: meldpunt vervoersarmoede van Rover" tekst="Rover vraagt reizigers welke ritten zij niet meer met het openbaar vervoer kunnen maken, om in kaart te brengen waar het OV geen serieuze keuze meer is." url="https://www.rover.nl/actueel/83-acties/2813-van-a-naar-nergens-rover-lanceert-meldpunt-vervoersarmoede" image="/mobiliteit/kansen/img/eerdere/rover-van-a-naar-nergens.jpg" %}
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

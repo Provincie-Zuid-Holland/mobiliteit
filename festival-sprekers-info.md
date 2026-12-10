@@ -1,4 +1,5 @@
 ---
+tegelstijl: true
 layout: pzh
 title: Sprekersinfo Festival "Bereikbaar"
 header_image: /mobiliteit/img/festival2027laag.png

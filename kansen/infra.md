@@ -1,15 +1,19 @@
 ---
-layout: pzh
+layout: kansen
 title: Goed functionerende & circulaire infrastructuur
-header_image: /mobiliteit/kansen/img/kop-infra.jpg
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: infra
 ---
-<p class="ondertitel">Kans 7 van negen kansen voor bereikbaarheid</p>
+
+<div class="beeldtekst">
+<figure class="fig">
+  <img src="/mobiliteit/kansen/img/kop-infra.jpg" style="object-position:0% 50%" alt="Goed functionerende & circulaire infrastructuur" loading="lazy">
+</figure>
+<div markdown="1">
 
 Zuid-Holland beschikt over uitstekende infrastructuur voor personen- en goederenvervoer. Om deze infrastructuur in goede staat te houden, wordt hard gewerkt aan aanleg en onderhoud van wandelpaden, fietspaden, auto-, spoor- en vaarwegen, bruggen, sluizen, tunnels en viaducten door 60 verschillende wegbeheerders, waar de provincie er één van is. Dit werken aan infrastructuur moet natuurlijk zo duurzaam mogelijk én circulair.
+
+</div>
+</div>
 
 Veel naoorlogse auto-, spoor- en waterwegen, bruggen, tunnels en viaducten zijn aan groot onderhoud toe, ook door meer en zwaardere voertuigen. Dat kost veel tijd en geld, veroorzaakt hinder en milieubelasting. Dat moeten we dus slim doen. Hieronder beschrijven we een aantal kansen hiervoor.
 
@@ -121,5 +125,3 @@ Meer over duurzame infrastructuur:
 -   [Duurzame grond-, weg- en waterbouw](https://vng.nl/artikelen/duurzame-grond-weg-en-waterbouw) bij de VNG, over de Aanpak Duurzaam GWW en het meewegen van de milieukosten (MKI) bij gunning
 
 </div>
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>

@@ -1,15 +1,19 @@
 ---
-layout: pzh
+layout: kansen
 title: Deelvervoer & hubs
-header_image: /mobiliteit/kansen/img/kop-deelvervoer.jpg
-menu: |
-    <a href="/mobiliteit/kansen/index.html">Negen kansen voor bereikbaarheid</a>
-    <a href="/mobiliteit/snelstudie/disclaimer.html">disclaimer</a>
-
+kans: deelvervoer
 ---
-<p class="ondertitel">Kans 4 van negen kansen voor bereikbaarheid</p>
+
+<div class="beeldtekst">
+<figure class="fig fig--heel">
+  <img src="/mobiliteit/kansen/img/kop-deelvervoer.jpg" alt="Deelvervoer & hubs" loading="lazy">
+</figure>
+<div markdown="1">
 
 Je hoeft niet overal een fiets te hebben, maar wilt misschien wel overal een fiets kunnen gebruiken. Dat is de deelfiets. Omdat een deelfiets meerdere 'baasjes' na elkaar heeft, gebruikt hij minder ruimte dan tweede of derde privéfietsen die bij een station gestald staan. Er zijn ook deelbakfietsen, deelscooters en deelauto's. Om fiets, OV, deelvervoer en auto handig te kunnen combineren, moet je zo snel en makkelijk kunnen overstappen bij stations, R-nethaltes hubs of andere knooppunten.  De conclusie van de snelstudie '[kansen voor deelfiets en deelscooter in Zuid-Holland](https://www.zuid-holland.nl/actueel/kennis-zuid-holland/onderzoeken-1/overzicht-onderzoeken/snelstudie-kansen-deelfiets-deelscooter-zuid/)' is dat deelfietsen en deelscooters bijdragen aan betere mobiliteit, omdat het een extra keuze is bovenop bestaand vervoer, vooral in het natransport op het OV (van de uitstaphalte naar je eindbestemming). Deze vormen van deelvervoer zijn schoon en nemen weinig ruimte in, wat wijken aantrekkelijker kan maken.
+
+</div>
+</div>
 
 De provincie Zuid-Holland stimuleert deelfietsen op verschillende manieren. Lees er meer over in onze [snelstudie over de deelfiets](/mobiliteit/snelstudie/deelfiets.html).
 
@@ -85,7 +89,7 @@ Er komen steeds meer partijen die reizigers de hele keten bieden. Zo ontwikkelt 
 
 <div class="voorbeeld voorbeeld--media">
 <figure class="fig">
-  <img src="/mobiliteit/kansen/img/pr-terreinen-rotterdam.jpg" alt="Kaart met P+R-terreinen rond Rotterdam" loading="lazy">
+  <img src="/mobiliteit/kansen/img/pr-terreinen-rotterdam.jpg" style="object-position:85% 50%" alt="Kaart met P+R-terreinen rond Rotterdam" loading="lazy">
   <figcaption>De ring van P+R-terreinen rond Rotterdam</figcaption>
 </figure>
 <div markdown="1">
@@ -99,7 +103,7 @@ Als de auto het eerste onderdeel vormt van een ketenreis, dan kom je al gauw uit
 
 <div class="voorbeeld voorbeeld--media">
 <figure class="fig">
-  <img src="/mobiliteit/kansen/img/carpoolen.jpg" alt="Auto’s op de snelweg" loading="lazy">
+  <img src="/mobiliteit/kansen/img/carpoolen.jpg" style="object-position:0% 50%" alt="Auto’s op de snelweg" loading="lazy">
 </figure>
 <div markdown="1">
 
@@ -125,5 +129,3 @@ Carpoolen (meerijden met iemand anders) is nooit populair geworden. Toch liggen 
 - [Pilot deelmobiliteit op Zeeuwse mbo-scholen](https://fietsberaad.nl/kennisbank/pilot-deelmobiliteit-op-zeeuwse-mbo-scholen)
 
 </div>
-
-<p class="terug"><a href="/mobiliteit/kansen/index.html">← terug naar de negen kansen</a></p>
