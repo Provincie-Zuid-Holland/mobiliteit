@@ -13,7 +13,7 @@ Wil jij een sessie verzorgen op het festival? Dat vinden we heel fijn! Samen mak
 
 
 
-Op de [Festival-webpagina](festival.html) zie je de laatste stand van zaken van het programma. Er komt ook een overzicht van de deelsessies. Dit schema is nog in opbouw.
+Op de [Festival-webpagina](festival.html) zie je de laatste stand van zaken van het programma. Er komt ook een overzicht van de sessies. Dit schema is nog in opbouw.
 
 - Doelgroep: mensen die werken aan het fijner maken van Zuid-Holland. Fijner om te wonen, te leven, te leren, te werken en bestemmingen te bereiken. Denk aan beleidsmakers (gemeente, provincie, rijk), adviseurs en ondernemers.
 - Sessieduur 20 minuten, afwijkende duur in overleg. Om je sessie interactief te maken adviseren wij een pitch van maximaal 10 minuten, gevolgd door interactie met de aanwezigen (bijvoorbeeld vragen, stellingen of een gesprek). Houd er rekening mee dat de sessies strak gepland zijn, zodat deelnemers ook andere sessies kunnen bezoeken. We vragen je daarom na 20 minuten af te ronden, daarna is er kort tijd om van zaal te wisselen, wat te drinken te pakken, etcetera.
@@ -22,10 +22,10 @@ Op de [Festival-webpagina](festival.html) zie je de laatste stand van zaken van 
 - Iedere sessie wordt in principe één keer gegeven (afwijken kan in overleg). Dan heb je zelf ook gelegenheid naar andere sessies te gaan. Tijden en zalen vullen we nog in. Laat ons weten als je restricties hebt qua tijden.
 - In het plenaire programma laten we een slide zien van iedere sessie.  We gebruiken daar de informatie uit het blokkenschema voor (titel, spreker, tijd, zaal, afbeelding). Zorg dus dat die info correct is. Helaas kunnen we niet iedereen het woord geven maar zullen we een paar sessies eruit pikken om een vraag over te stellen.
 
-## Over de parallel-sessies
+## Praktisch voor je sessie
 
 - In alle zalen is een scherm aanwezig. Je kunt daar via een teams vergadering op inloggen, dat is best wat gedoe en je hebt dan dus internet op je laptop nodig. In sommige zalen kun je ook je laptop met een HDMI-kabel gebruiken.
-- Wij sturen achteraf geen presentaties rond. Als je je slides wilt delen moeten jullie dat zelf met de aanwezigen regelen. In het blokkenschema kunnen we (zoals gezegd) een link plaatsen. Dus als al weet dat je de slides op de site van je eigen organisatie gaat zetten, is het een optie om die link hier door te doorgeven.
+- Wij sturen achteraf geen presentaties rond. Als je je slides wilt delen moeten jullie dat zelf met de aanwezigen regelen. In het blokkenschema kunnen we (zoals gezegd) een link plaatsen. Weet je al dat je de slides op de site van je eigen organisatie zet? Geef ons dan die link door.
 - Tijdens de inloop van 13:00 tot 13:30 kun je alvast een kijkje nemen in de zaal waar je gaat presenteren. Je kunt dan ook het scherm testen als je wilt.
 - We proberen in alle zalen iemand van de provincie te hebben die kan helpen als dingen even niet zo lopen als je dacht.
 - In de buurt van alle zalen zijn keukentjes met koffiemachines en quooker (die ook Spa-rood maakt)

@@ -65,6 +65,13 @@
     /* Vierkantje in PZH-blauw voor elke H2, zoals op de kanspagina's */
     .content > h2 { display: flex; align-items: center; gap: 14px; }
     .content > h2::before { content: ""; width: 16px; height: 16px; flex: none; background: #281f6b; }
+    /* Aanmeldknop bovenaan en het kader "Pak zelf het podium" */
+    .knop { display: inline-block; background: #281f6b; color: #fff; padding: 12px 24px; font-weight: 500; text-decoration: none; }
+    .knop:hover, .knop:focus-visible { background: #3f3591; color: #fff; }
+    .knop:focus-visible { outline: 3px solid #281f6b; outline-offset: 3px; }
+    .podium { margin-top: 24px; }
+    .podium h2 { font-size: 26px; margin: 0 0 10px; }
+    .podium p:last-child { margin-bottom: 0; }
 
     #overlay {
       display: none;
@@ -226,8 +233,15 @@
 
   <h1>Festival Bereikbaar | Kansen voor Zuid-Holland</h1>
   <p><strong>Dinsdagmiddag 9 februari 2027, provinciehuis Zuid-Holland in Den Haag.</strong></p>
+  <p><a class="knop" href="https://festivalbereikbaar.pzh-events.nl/page/2440760">Meld je gratis aan</a></p>
   <p>Dit jaar kijken we tijdens Festival Bereikbaar naar de <strong>kansen voor Zuid-Holland</strong>. Er komen een kwart miljoen woningen bij, de economie groeit en veel wegen en bruggen moeten op de schop. Al die veranderingen zorgen voor grote uitdagingen, maar geven ook kansen om zaken anders aan te pakken. Daarover gaat de editie van 2027.</p>
-  <p>Met korte pitches en meer dan 25 interactieve deelsessies ben je snel up-to-date. We richten ons daarbij op de toekomst. <a href="https://www.linkedin.com/in/daan-zieren-710565227/" target="_blank">Daan Zieren</a>, de nieuwe directeur van Rover, neemt ons mee in de wensen van een grote groep reizigers: jonge mensen. Natuurlijk komen ook de thema's uit de studie <a href="kansen/">Kansen voor Zuid-Holland</a> aan bod: voorzieningen dichtbij, lopen en fietsen, openbaar en flexibel vervoer, deelvervoer en hubs, veiligheid, slimme en duurzame mobiliteit. Maar wat we precies gaan doen, bepaal jij. Je bent van harte welkom om zelf een sessie te verzorgen (zie de <a href="festival-sprekers-info">informatie voor sprekers</a> en neem contact met ons op via <a href="mailto:kenniszuidholland@pzh.nl">kenniszuidholland@pzh.nl</a>).</p>
+  <p>Met korte pitches en interactieve sessies ben je snel up-to-date. Ook dit jaar verwachten we meer dan 25 sessies. We richten ons daarbij op de toekomst. <a href="https://www.linkedin.com/in/daan-zieren-710565227/" target="_blank">Daan Zieren</a>, de nieuwe directeur van Rover, neemt ons mee in de wensen van een grote groep reizigers: jonge mensen. Natuurlijk komen ook de thema's uit de studie <a href="kansen/">Kansen voor Zuid-Holland</a> aan bod, van voorzieningen dichtbij tot gedrag.</p>
+
+  <div class="geel podium">
+    <h2>Pak zelf het podium</h2>
+    <p>Wat we precies gaan doen, bepaal jij. Je bent van harte welkom om zelf een sessie te geven. Dit jaar geven we ook nadrukkelijk het podium aan jonge mensen met vernieuwende ideeën.</p>
+    <p>Lees de <a href="festival-sprekers-info">informatie voor sprekers</a> en neem contact met ons op via <a href="mailto:kenniszuidholland@pzh.nl">kenniszuidholland@pzh.nl</a>.</p>
+  </div>
 
   <h2>Programma</h2>
   <table>
@@ -238,13 +252,13 @@
       <tr><td class="tijd">13:00</td><td>Ontvangst met koffie en thee</td></tr>
       <tr><td class="tijd">13:30</td><td>Aftrap Irma Kenter (domeindirecteur Bereikbaarheid, Wonen, Recreatie, Toerisme en Sport Provincie Zuid-Holland)</td></tr>
       <tr><td class="tijd">13:40</td><td>Keynote: Jonge mensen zijn een grote groep in het OV, door <a href="https://www.rover.nl/actueel/43-vereniging/2779-daan-zieren-nieuwe-directeur-rover" target="_blank">Daan Zieren</a>, directeur Rover</td></tr>
-      <tr><td class="tijd">13:50</td><td>Inspirerende korte pitches en een overzicht van de deelsessies</td></tr>
-      <tr><td class="tijd">14:30</td><td>Parallelsessies in verschillende rondes verdeeld over tien zalen (zie hieronder)</td></tr>
-      <tr><td class="tijd">16:30</td><td>Gedeputeerde Jeroen van Dijken (bereikbaarheid) blikt terug op de samenhang van ruimtelijke inrichting en bereikbaarheid. Gevolgd door een feestelijke netwerkborrel</td></tr>
+      <tr><td class="tijd">13:50</td><td>Inspirerende korte pitches en een overzicht van de sessies</td></tr>
+      <tr><td class="tijd">14:30</td><td>Sessies in verschillende rondes, verdeeld over tien zalen (zie hieronder)</td></tr>
+      <tr><td class="tijd">16:30</td><td>Gedeputeerde Jeroen van Dijken (bereikbaarheid) blikt terug op de samenhang van ruimtelijke inrichting en bereikbaarheid. Daarna een feestelijke netwerkborrel tot 17:30 uur</td></tr>
     </tbody>
   </table>
 
-  <h2 id="sessies">Deelsessies</h2>
+  <h2 id="sessies">Sessies</h2>
   <!-- De tien kansen als tegels, altijd zichtbaar (data/kanskleuren.js) -->
   <div id="tracksBlok" hidden>
     <p>De <a href="kansen/">kansen voor Zuid-Holland</a> geven structuur, maar niet alles hoeft erin te passen! <span id="trackuitleg"></span></p>
@@ -253,13 +267,13 @@
   </div>
   <!-- Zonder sessies in data/sessies2027.js -->
   <div id="sessiesVolgen" class="geel" hidden>
-    <p><strong>De deelsessies volgen.</strong> Op deze pagina verschijnen ze zodra ze bekend zijn, later ook met tijden en zalen.</p>
+    <p><strong>De sessies volgen.</strong> Op deze pagina verschijnen ze zodra ze bekend zijn, later ook met tijden en zalen.</p>
     <p>Wil je zelf een sessie geven? Lees de <a href="festival-sprekers-info">informatie voor sprekers</a> en neem contact met ons op.</p>
   </div>
   <!-- Met sessies -->
   <div id="sessiesLijst" hidden>
     <p class="wissel" id="wissel" hidden></p>
-    <p>Je kunt uit <span id="aantal"></span> deelsessies kiezen. Keuzestress? Geen zorgen: je kiest op de middag gewoon zelf waar je heen wilt. Je hoeft je niet voor sessies aan te melden. Klik op een sessie voor meer info.</p>
+    <p>Je kunt uit <span id="aantal"></span> sessies kiezen. Keuzestress? Geen zorgen: je kiest op de middag gewoon zelf waar je heen wilt. Je hoeft je niet voor sessies aan te melden. Klik op een sessie voor meer info.</p>
     <div id="groepen" hidden></div>
     <table id="sessionsList">
       <thead>
