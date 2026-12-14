@@ -100,5 +100,17 @@ const data = {
       title: "Efficiënt beheren en onderhouden van wegen, fietspaden en bruggen",
       kans: 7
     },
+    {
+      session: "16",
+      title: "Dashboard deelmobiliteit, open source van en voor overheden",
+      details: "[dashboarddeelmobiliteit.nl](https://dashboarddeelmobiliteit.nl _blank)",
+      kans: 4
+    },
+    {
+      session: "17",
+      title: "Gezond ontwerpen",
+      spreker: "Rob de Wit e.a.",
+      kans: 1
+    },
   ]
 };

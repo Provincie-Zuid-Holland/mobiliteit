@@ -273,7 +273,7 @@
   <!-- Met sessies -->
   <div id="sessiesLijst" hidden>
     <p class="wissel" id="wissel" hidden></p>
-    <p>Je kunt uit <span id="aantal"></span> sessies kiezen. Keuzestress? Geen zorgen: je kiest op de middag gewoon zelf waar je heen wilt. Je hoeft je niet voor sessies aan te melden. Klik op een sessie voor meer info.</p>
+    <p>Keuzestress? Geen zorgen: je kiest op de middag gewoon zelf waar je heen wilt. Je hoeft je niet voor sessies aan te melden. Klik op een sessie voor meer info.</p>
     <div id="groepen" hidden></div>
     <table id="sessionsList">
       <thead>
@@ -375,7 +375,6 @@
         return;
       }
       document.getElementById('sessiesLijst').hidden = false;
-      document.getElementById('aantal').textContent = sessions.length;
 
       const metKans = sessions.some(s => kansVan(s.kans));
       const perKans = metKans && getQueryParam('weergave') !== 'tijd';
