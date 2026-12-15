@@ -70,9 +70,9 @@ In Antwerpen bestaat al zo'n platform: op [Slim naar Antwerpen](https://www.slim
 
 ## Geef groen bij iVRI's
 
-Een intelligente verkeersregelinstallatie (iVRI) is een verkeerslicht dat het verkeer slimmer kan laten doorstromen. Daar horen wel (beleids)keuzes bij: wie krijgt wanneer prioriteit? In het Westland krijgen vrachtwagens prioriteit bij verkeerslichten, waardoor ze niet hoeven te stoppen. Dat scheelt tijd, brandstof en CO₂. Ook worden er steeds meer systemen ontwikkeld om fietsers sneller groen te geven (met app, lus in wegdek, radar), bijvoorbeeld bij regen (met regensensor) of voor groepen fietsers (met infrarood). Steeds bekender is de aftelklok, waarbij lampjes een indicatie geven hoe lang fietsers nog moeten wachten voordat ze groen licht krijgen (ook wel: 'wachtverzachter'), al dan niet in combinatie met groene golven.
+Een intelligent verkeerslicht (iVRI) laat het verkeer slimmer doorstromen. Maar wie krijgt voorrang? Dat is een beleidskeuze. In het Westland krijgen vrachtwagens groen, zodat ze niet hoeven te stoppen: dat scheelt tijd, brandstof en CO₂. Fietsers krijgen sneller groen via een app, een lus in het wegdek of radar, bijvoorbeeld bij regen of als er een groep aankomt. Een aftelklok laat zien hoe lang ze nog moeten wachten.
 
-Sinds 2026 is er de app [Da's zo gefietst](https://www.zuid-holland.nl/onderwerpen/verkeer-vervoer/fiets/fiets-app-da-s-zo-gefietst/), samen ontwikkeld door Zuid-Holland, Limburg, Noord-Brabant, Overijssel en Utrecht. De app laat een iVRI weten dat er een fietser aankomt, zodat die sneller groen krijgt. Daarnaast kun je meedoen aan challenges en punten sparen voor kortingen.
+Sinds 2026 is er de app [Da's zo gefietst](https://www.zuid-holland.nl/onderwerpen/verkeer-vervoer/fiets/fiets-app-da-s-zo-gefietst/) van Zuid-Holland en vier andere provincies. De app meldt je aan bij de iVRI, zodat je sneller groen krijgt. Je kunt er ook challenges mee doen en punten sparen.
 
 </div>
 </div>
