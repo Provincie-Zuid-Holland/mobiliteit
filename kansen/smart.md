@@ -31,7 +31,15 @@ Daarmee verschuift ook de rol van de wegbeheerder. Steeds meer processen worden 
     <img src="/mobiliteit/kansen/img/smart-lagen.webp" data-stil="/mobiliteit/kansen/img/smart-lagen.jpg" width="360" height="640" alt="Animatie in lagen: bovenin mensen in overleg, daaronder een digitale laag met datastromen, onderin de straat met auto's, fietsers, een brug en schepen." loading="lazy">
   </picture>
 </figure>
-<div></div>
+<div markdown="1">
+
+**Naast asfalt een digitale laag**
+
+Slimme mobiliteit voegt aan wegen, vaarwegen en bruggen een digitale laag toe. Voertuigen, verkeerslichten, bruggen en weggebruikers wisselen voortdurend gegevens uit. Systemen voorspellen en grijpen zelf in; de wegbeheerder houdt toezicht en stuurt bij waar nodig.
+
+Zo haal je meer uit de infrastructuur die er al ligt: soepeler, veiliger en schoner. En een slimme route-app laat de automobilist ook zien wanneer lopen, fietsen of ov sneller is.
+
+</div>
 </div>
 
 <div class="voorbeeld voorbeeld--media voorbeeld--half">

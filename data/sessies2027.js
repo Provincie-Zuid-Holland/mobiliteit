@@ -112,5 +112,12 @@ const data = {
       spreker: "Rob de Wit e.a.",
       kans: 1
     },
+    {
+      session: "18",
+      title: "Mobiliteitsscore: een bredere focus dan parkeren",
+      spreker: "Natuur & Milieu, met CROW",
+      details: "Bij gebiedsontwikkeling begint het gesprek over bereikbaarheid nu vaak bij de parkeernorm. De mobiliteitsscore draait dat om: je start bij het type gebied en richt het in volgens STOMP, met eerst lopen, fietsen en ov.",
+      kans: 1
+    },
   ]
 };
