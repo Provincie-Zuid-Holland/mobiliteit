@@ -26,7 +26,7 @@ const data = {
     },
     {
       session: "2",
-      title: "The Hill of Hysteria (de weerstand tegen autoluw beleid)",
+      title: "De weerstand tegen autoluw beleid (onder voorbehoud)",
       spreker: "The Lab of Thought",
       details: "Fietsstraat, autoluw centrum, voetgangerszone: elke maatregel die de auto ruimte afneemt, stuit op verzet. Dat verzet volgt een voorspelbare curve. Het piekt rond de invoering en zakt daarna weg, zodra mensen merken dat het zo prettiger is. Amsterdam, Pontevedra en Parijs gingen je voor. Hoe kom je als bestuurder of beleidsmaker over de heuvel? [Lees het artikel](https://thelabofthought.co/library/the-hill-of-hysteria _blank)",
       kans: 10
@@ -118,6 +118,13 @@ const data = {
       spreker: "Natuur & Milieu, met CROW",
       details: "Bij gebiedsontwikkeling begint het gesprek over bereikbaarheid nu vaak bij de parkeernorm. De mobiliteitsscore draait dat om: je start bij het type gebied en richt het in volgens STOMP, met eerst lopen, fietsen en ov.",
       kans: 1
+    },
+    {
+      session: "19",
+      title: "De slimme & veilige bezorgfiets",
+      spreker: "Oumar Sylla (Deelfiets Nederland)",
+      details: "[deelfietsnederland.nl](https://deelfietsnederland.nl _blank)",
+      kans: 5
     },
   ]
 };
