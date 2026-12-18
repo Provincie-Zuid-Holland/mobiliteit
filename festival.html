@@ -235,7 +235,7 @@
   <p><strong>Dinsdagmiddag 9 februari 2027, provinciehuis Zuid-Holland in Den Haag.</strong></p>
   <p><a class="knop" href="https://festivalbereikbaar.pzh-events.nl/page/2440760">Meld je gratis aan</a></p>
   <p>Dit jaar kijken we tijdens Festival Bereikbaar naar de <strong>kansen voor Zuid-Holland</strong>. Er komen een kwart miljoen woningen bij, de economie groeit en veel wegen en bruggen moeten op de schop. Al die veranderingen zorgen voor grote uitdagingen, maar geven ook kansen om zaken anders aan te pakken. Daarover gaat de editie van 2027.</p>
-  <p>Met korte pitches en interactieve sessies ben je snel up-to-date. Ook dit jaar verwachten we meer dan 25 sessies. We richten ons daarbij op de toekomst. <a href="https://www.linkedin.com/in/daan-zieren-710565227/" target="_blank">Daan Zieren</a>, de nieuwe directeur van Rover, neemt ons mee in de wensen van een grote groep reizigers: jonge mensen. Natuurlijk komen ook de thema's uit de studie <a href="kansen/">Kansen voor Zuid-Holland</a> aan bod, van voorzieningen dichtbij tot gedrag.</p>
+  <p>Met korte pitches en interactieve sessies ben je snel up-to-date. Ook dit jaar verwachten we meer dan 25 sessies. We richten ons daarbij op de toekomst. <a href="https://www.linkedin.com/in/daan-zieren-710565227/" target="_blank">Daan Zieren</a>, de nieuwe directeur van Rover, neemt ons mee in de wensen van een grote groep reizigers: jonge mensen. Natuurlijk komen ook de thema's uit de studie <a href="kansen/">Kansen voor Zuid-Holland</a> aan bod, van voorzieningen dichtbij tot gedrag. We organiseren dit festival samen met de MRDH, andere regio's en gemeenten.</p>
 
   <div class="geel podium">
     <h2>Pak zelf het podium</h2>
@@ -347,7 +347,7 @@
     const kleur = k => k ? `--c:${k.c};${k.t ? '--t:' + k.t : ''}` : '';
     let kansFilter = getQueryParam('kans');
     // Weergave: per kans (standaard zodra sessies een kans hebben) of als tijdtabel (?weergave=tijd)
-    const SPECIAL = { k: 'Special', c: '#5c5c5c' };
+    const SPECIAL = { k: 'Overig', c: '#5c5c5c' };
 
     function sortSessions(sessions) {
       const opZaal = getQueryParam('sort') === 'zaal';
@@ -460,8 +460,8 @@
     function tekenTracks(sessions, perKans) {
       document.getElementById('tracksBlok').hidden = false;
       document.getElementById('trackuitleg').textContent = perKans
-        ? 'Klik op een kans om naar de sessies te gaan.'
-        : 'Klik op een kans om alleen die sessies te zien.';
+        ? 'Klik op een kans om naar de sessies te gaan. Het programma is nog in opbouw en onder voorbehoud.'
+        : 'Klik op een kans om alleen die sessies te zien. Het programma is nog in opbouw en onder voorbehoud.';
       document.getElementById('tracks').innerHTML = KANSEN.map(k => {
         const n = sessions.filter(s => s.kans == k.n).length;
         const aantal = n ? `${n} ${n === 1 ? 'sessie' : 'sessies'}` : 'nog geen sessies';

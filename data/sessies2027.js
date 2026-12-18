@@ -26,9 +26,9 @@ const data = {
     },
     {
       session: "2",
-      title: "De weerstand tegen autoluw beleid (onder voorbehoud)",
+      title: "De weerstand tegen autoluw beleid",
       spreker: "The Lab of Thought",
-      details: "Fietsstraat, autoluw centrum, voetgangerszone: elke maatregel die de auto ruimte afneemt, stuit op verzet. Dat verzet volgt een voorspelbare curve. Het piekt rond de invoering en zakt daarna weg, zodra mensen merken dat het zo prettiger is. Amsterdam, Pontevedra en Parijs gingen je voor. Hoe kom je als bestuurder of beleidsmaker over de heuvel? [Lees het artikel](https://thelabofthought.co/library/the-hill-of-hysteria _blank)",
+      details: "Onder voorbehoud. Fietsstraat, autoluw centrum, voetgangerszone: elke maatregel die de auto ruimte afneemt, stuit op verzet. Dat verzet volgt een voorspelbare curve. Het piekt rond de invoering en zakt daarna weg, zodra mensen merken dat het zo prettiger is. Amsterdam, Pontevedra en Parijs gingen je voor. Hoe kom je als bestuurder of beleidsmaker over de heuvel? [Lees het artikel](https://thelabofthought.co/library/the-hill-of-hysteria _blank)",
       kans: 10
     },
     {
@@ -125,6 +125,18 @@ const data = {
       spreker: "Oumar Sylla (Deelfiets Nederland)",
       details: "[deelfietsnederland.nl](https://deelfietsnederland.nl _blank)",
       kans: 5
+    },
+    {
+      session: "20",
+      title: "Gebruik gemeenschapskracht & zet in op commons",
+      details: "Onder voorbehoud. [Maatschappelijke initiatieven bouwen mee](https://www.zuid-holland.nl/actueel/nieuws/november-2026/maatschappelijke-initiatieven-bouwen-mee-circulair/ _blank)"
+    },
+    {
+      session: "21",
+      title: "Fietsen top of mind bij bestuurders",
+      spreker: "Fietsersbond",
+      details: "Onder voorbehoud.",
+      kans: 2
     },
   ]
 };
